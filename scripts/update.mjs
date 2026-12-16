@@ -57,6 +57,8 @@ try {
     data
   };
   writeFileSync(OUT, JSON.stringify(out) + '\n');
+  // Plain text copy: easier for a person (or Claude) to read than JSON.
+  writeFileSync('projections.txt', 'asOf: ' + out.asOf + '\nlabel: ' + out.label + '\ngameweeks: ' + out.gws.join(',') + '\n---\n' + data + '\n');
   console.log('Saved ' + rows.length + ' players for GW' + next.id);
 } catch (e) {
   // Shows up as a red message on the run page, so the reason is easy to see.
