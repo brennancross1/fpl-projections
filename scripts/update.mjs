@@ -120,14 +120,30 @@ try {
   if (!next) throw new Error('The FPL site shows no upcoming gameweek; leaving ' + OUT + ' unchanged.');
 
   const teams = Object.fromEntries(j.teams.map(t => [t.id, String(t.short_name || '').toUpperCase()]));
-  // Price, position and injury news come from the official data, matched by name and club.
+  // Results so far: each club's games played and recent goals, used to judge attack, defence and rotation.
+  const fx = await getFixtures();
+  const tstat = {};
+  j.teams.forEach(t => { tstat[t.id] = { p: 0, gf: 0, ga: 0, games: [] }; });
+  (fx || []).filter(f => f.finished && f.team_h_score !== null && f.team_h_score !== undefined && f.team_a_score !== null && f.team_a_score !== undefined)
+    .sort((a, b) => String(a.kickoff_time).localeCompare(String(b.kickoff_time)))
+    .forEach(f => {
+      [[f.team_h, f.team_h_score, f.team_a_score], [f.team_a, f.team_a_score, f.team_h_score]].forEach(([id, gf, ga]) => {
+        const t = tstat[id]; if (!t) return;
+        t.p++; t.gf += gf; t.ga += ga; t.games.push([gf, ga]);
+      });
+    });
+  const last6 = (t) => t.games.slice(-6);
+  // Price, position, injury news and playing time come from the official data, matched by name and club.
   const POS = { 1: 'GK', 2: 'DEF', 3: 'MID', 4: 'FWD' };
   const meta = {};
   for (const p of j.elements) {
     const key = String(p.web_name) + '|' + teams[p.team];
-    if (!meta[key]) meta[key] = { cost: Number.isFinite(p.now_cost) ? (p.now_cost / 10).toFixed(1) : '', pos: POS[p.element_type] || '', news: String(p.news || '').replace(/[|\r\n,]+/g, ' ').trim().slice(0, 60) };
+    const games = (tstat[p.team] || {}).p || 0;
+    const sec = games > 0 && Number.isFinite(p.starts) ? Math.round(Math.min(1, p.starts / games) * 100) : '';
+    const num = (v) => { const x = parseFloat(v); return Number.isFinite(x) ? String(Math.round(x * 100) / 100) : ''; };
+    if (!meta[key]) meta[key] = { cost: Number.isFinite(p.now_cost) ? (p.now_cost / 10).toFixed(1) : '', pos: POS[p.element_type] || '', news: String(p.news || '').replace(/[|\r\n,]+/g, ' ').trim().slice(0, 60), sec, xg: num(p.expected_goals_per_90), xa: num(p.expected_assists_per_90) };
   }
-  const extra = (n, t) => { const m = meta[n + '|' + t]; return m ? '|' + m.cost + '|' + m.pos + '|' + m.news : '|||'; };
+  const extra = (n, t) => { const m = meta[n + '|' + t]; return m ? '|' + m.cost + '|' + m.pos + '|' + m.news + '|' + m.sec + '|' + m.xg + '|' + m.xa : '||||||'; };
   let out, data, count;
   try {
     const form = parseForm(await getFormHtml(), next.id);
@@ -158,9 +174,13 @@ try {
     out = { asOf: new Date().toISOString(), label: 'the official FPL site', source: API, gws: [next.id], data };
   }
   // Fixtures for the next few gameweeks (small), so the tracker can fill opponents without calling the FPL site itself.
-  const fx = await getFixtures();
   if (fx) {
-    out.teams = j.teams.map(t => ({ id: t.id, name: t.name, short_name: t.short_name }));
+    out.teams = j.teams.map(t => {
+      const st = tstat[t.id], l6 = last6(st);
+      return { id: t.id, name: t.name, short_name: t.short_name,
+        sah: t.strength_attack_home, saa: t.strength_attack_away, sdh: t.strength_defence_home, sda: t.strength_defence_away,
+        p: st.p, gf: st.gf, ga: st.ga, gf6: l6.reduce((a, g) => a + g[0], 0), ga6: l6.reduce((a, g) => a + g[1], 0), n6: l6.length, cs6: l6.filter(g => g[1] === 0).length };
+    });
     out.fixtures = fx
       .filter(f => f.event && f.event >= next.id && f.event <= next.id + 5)
       .map(f => ({ event: f.event, team_h: f.team_h, team_a: f.team_a, kickoff_time: f.kickoff_time }));
