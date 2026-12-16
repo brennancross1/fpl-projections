@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const API = 'https://fantasy.premierleague.com/api/bootstrap-static/';
+const FIX_API = 'https://fantasy.premierleague.com/api/fixtures/';
 const OUT = 'projections.json';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
@@ -24,6 +25,16 @@ async function getJson() {
     }
   }
   throw new Error('Could not load the FPL data: ' + lastErr.message);
+}
+
+async function getFixtures() {
+  if (process.env.FIXTURES_FILE) return JSON.parse(readFileSync(process.env.FIXTURES_FILE, 'utf8')); // for testing
+  try {
+    const res = await fetch(FIX_API, { headers: { 'user-agent': UA, accept: 'application/json' } });
+    if (!res.ok) return null;
+    const f = await res.json();
+    return Array.isArray(f) ? f : null;
+  } catch (e) { return null; }
 }
 
 try {
@@ -56,6 +67,14 @@ try {
     gws: [next.id],
     data
   };
+  // Fixtures for the next few gameweeks (small), so the tracker can fill opponents without calling the FPL site itself.
+  const fx = await getFixtures();
+  if (fx) {
+    out.teams = j.teams.map(t => ({ id: t.id, name: t.name, short_name: t.short_name }));
+    out.fixtures = fx
+      .filter(f => f.event && f.event >= next.id && f.event <= next.id + 5)
+      .map(f => ({ event: f.event, team_h: f.team_h, team_a: f.team_a, kickoff_time: f.kickoff_time }));
+  }
   writeFileSync(OUT, JSON.stringify(out) + '\n');
   // Script copy: lets a web page load the numbers with a <script> tag, which works where fetch() is blocked.
   writeFileSync('projections.js', 'window.FPL_PROJECTIONS=' + JSON.stringify(out) + ';\n');

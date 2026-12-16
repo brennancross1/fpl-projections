@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '17 11,23 * * *'   # twice a day (about 6:17am and 6:17pm US Eastern)
   workflow_dispatch: {}        # lets you run it by hand from the Actions tab
+  push:
+    paths: ['scripts/**']      # also runs when the update script changes
 
 permissions:
   contents: write
