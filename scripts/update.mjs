@@ -178,7 +178,7 @@ try {
     out.teams = j.teams.map(t => {
       const st = tstat[t.id], l6 = last6(st);
       return { id: t.id, name: t.name, short_name: t.short_name,
-        sah: t.strength_attack_home, saa: t.strength_attack_away, sdh: t.strength_defence_home, sda: t.strength_defence_away,
+        soh: t.strength_overall_home, soa: t.strength_overall_away,   // 1-5 overall strength (the attack/defence ratings are not filled in this season)
         p: st.p, gf: st.gf, ga: st.ga, gf6: l6.reduce((a, g) => a + g[0], 0), ga6: l6.reduce((a, g) => a + g[1], 0), n6: l6.length, cs6: l6.filter(g => g[1] === 0).length };
     });
     out.fixtures = fx
