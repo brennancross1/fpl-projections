@@ -1,10 +1,12 @@
-// Reads the official Fantasy Premier League data and saves each player's expected points
-// for the next gameweek to projections.json. Runs on GitHub (see .github/workflows/update.yml).
+// Saves each player's projected points to projections.json. Runs on GitHub (see .github/workflows/update.yml).
+// 1. Preferred: the FPL Form predicted-points table (next six gameweeks, takes the opponent into account).
+// 2. Fallback: the official FPL site's own expected points (next gameweek only, mostly form-based).
 // If anything looks wrong it stops without touching the existing file, so the last good numbers stay.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const API = 'https://fantasy.premierleague.com/api/bootstrap-static/';
 const FIX_API = 'https://fantasy.premierleague.com/api/fixtures/';
+const FORM_URL = 'https://fplform.com/fpl-predicted-points';
 const OUT = 'projections.json';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 
@@ -37,6 +39,78 @@ async function getFixtures() {
   } catch (e) { return null; }
 }
 
+// ---- FPL Form ----
+function decode(t) {
+  return t
+    .replace(/&#x([0-9a-f]+);/gi, (m, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (m, d) => String.fromCodePoint(parseInt(d, 10)))
+    .replace(/&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+}
+function cellText(h) {
+  return decode(h.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+async function getFormHtml() {
+  if (process.env.FORM_FILE) return readFileSync(process.env.FORM_FILE, 'utf8'); // for testing
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 90000);
+  try {
+    const res = await fetch(FORM_URL, { signal: ctl.signal, headers: { 'user-agent': 'fpl-projections-updater (personal project; twice daily)', accept: 'text/html' } });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    // The page is huge, but the tables come first: stop reading once both have ended.
+    const reader = res.body.getReader();
+    const chunks = []; let got = 0, html = '';
+    while (got < 16 * 1024 * 1024) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      chunks.push(Buffer.from(value)); got += value.length;
+      html = Buffer.concat(chunks).toString('utf8');
+      if ((html.match(/<\/table>/gi) || []).length >= 2) break;
+    }
+    try { await reader.cancel(); } catch (e) {}
+    return html;
+  } finally { clearTimeout(timer); }
+}
+// Returns { gws:[16..21], rows:[{n,t,vals:[...]}] } or throws with the reason.
+function parseForm(html, nextId) {
+  if (/just a moment|cf-chl|challenge-platform/i.test(html.slice(0, 20000))) throw new Error('blocked by a bot check');
+  const trs = html.match(/<tr[\s\S]*?<\/tr>/gi) || [];
+  let head = null, cols = null;
+  for (const tr of trs) {
+    const cells = (tr.match(/<t[hd][\s\S]*?<\/t[hd]>/gi) || []).map(cellText);
+    if (cells.includes('Player') && cells.includes('Team') && cells.some(c => /^Pts GW\s*\d+/.test(c))) {
+      head = cells;
+      const pts = [];
+      cells.forEach((c, i) => { const m = c.match(/^Pts GW\s*(\d+)\b/); if (m) pts.push({ gw: parseInt(m[1], 10), i }); });
+      cols = { player: cells.indexOf('Player'), team: cells.indexOf('Team'), prob: cells.findIndex(c => /^Prob\.? of Appear/.test(c)), pts };
+      break;
+    }
+  }
+  if (!head) throw new Error('could not find the predicted-points table');
+  cols.pts.sort((a, b) => a.gw - b.gw);
+  const gws = cols.pts.map(x => x.gw);
+  if (gws[0] !== nextId) throw new Error('the table starts at GW' + gws[0] + ' but the next gameweek is GW' + nextId);
+  const seen = new Set(); const rows = [];
+  for (const tr of trs) {
+    if (!/<td/i.test(tr)) continue;
+    const cells = (tr.match(/<t[hd][\s\S]*?<\/t[hd]>/gi) || []).map(cellText);
+    if (cells.length !== head.length) continue;
+    const n = cells[cols.player], t = String(cells[cols.team] || '').toUpperCase();
+    if (!n || !/^[A-Z]{3}$/.test(t) || /[|\n]/.test(n)) continue;
+    const key = n + '|' + t;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const vals = cols.pts.map(x => parseFloat(cells[x.i]));
+    if (vals.every(v => isNaN(v))) continue;
+    // Their points assume the player appears. For the next match, weigh by the chance of appearing.
+    const prob = cols.prob >= 0 ? parseFloat(cells[cols.prob]) : NaN;
+    if (!isNaN(prob) && prob >= 0 && prob <= 1 && !isNaN(vals[0])) vals[0] = vals[0] * prob;
+    rows.push({ n, t, vals: vals.map(v => isNaN(v) ? '' : String(Math.round(v * 10) / 10)) });
+  }
+  if (rows.length < 250) throw new Error('only ' + rows.length + ' players found');
+  return { gws, rows };
+}
+
 try {
   const j = await getJson();
   if (!j || !Array.isArray(j.elements) || !Array.isArray(j.teams) || !Array.isArray(j.events)) {
@@ -46,27 +120,34 @@ try {
   if (!next) throw new Error('The FPL site shows no upcoming gameweek; leaving ' + OUT + ' unchanged.');
 
   const teams = Object.fromEntries(j.teams.map(t => [t.id, String(t.short_name || '').toUpperCase()]));
-  const rows = [];
-  for (const p of j.elements) {
-    const v = parseFloat(p.ep_next);
-    if (isNaN(v) || !teams[p.team] || !p.web_name || /[|\n]/.test(p.web_name)) continue;
-    rows.push({ n: p.web_name, t: teams[p.team], v: Math.round(v * 10) / 10 });
+  let out, data, count;
+  try {
+    const form = parseForm(await getFormHtml(), next.id);
+    data = form.rows
+      .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
+      .map(r => r.n + '|' + r.t + '|' + r.vals.join(','))
+      .join('\n');
+    count = form.rows.length;
+    out = { asOf: new Date().toISOString(), label: 'FPL Form', source: FORM_URL, gws: form.gws, data };
+    console.log('Using FPL Form: ' + count + ' players, GW' + form.gws[0] + '-' + form.gws[form.gws.length - 1]);
+  } catch (e) {
+    console.log('::warning title=FPL Form not used::' + String(e && e.message || e).replace(/\s+/g, ' ').slice(0, 300));
+    const rows = [];
+    for (const p of j.elements) {
+      const v = parseFloat(p.ep_next);
+      if (isNaN(v) || !teams[p.team] || !p.web_name || /[|\n]/.test(p.web_name)) continue;
+      rows.push({ n: p.web_name, t: teams[p.team], v: Math.round(v * 10) / 10 });
+    }
+    if (rows.length < 250) {
+      throw new Error('Data looked incomplete (' + rows.length + ' players); leaving ' + OUT + ' unchanged.');
+    }
+    data = rows
+      .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
+      .map(r => r.n + '|' + r.t + '|' + r.v)
+      .join('\n');
+    count = rows.length;
+    out = { asOf: new Date().toISOString(), label: 'the official FPL site', source: API, gws: [next.id], data };
   }
-  if (rows.length < 250) {
-    throw new Error('Data looked incomplete (' + rows.length + ' players); leaving ' + OUT + ' unchanged.');
-  }
-  const data = rows
-    .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
-    .map(r => r.n + '|' + r.t + '|' + r.v)
-    .join('\n');
-
-  const out = {
-    asOf: new Date().toISOString(),
-    label: 'the official FPL site',
-    source: API,
-    gws: [next.id],
-    data
-  };
   // Fixtures for the next few gameweeks (small), so the tracker can fill opponents without calling the FPL site itself.
   const fx = await getFixtures();
   if (fx) {
@@ -80,7 +161,7 @@ try {
   writeFileSync('projections.js', 'window.FPL_PROJECTIONS=' + JSON.stringify(out) + ';\n');
   // Plain text copy: easier for a person (or Claude) to read than JSON.
   writeFileSync('projections.txt', 'asOf: ' + out.asOf + '\nlabel: ' + out.label + '\ngameweeks: ' + out.gws.join(',') + '\n---\n' + data + '\n');
-  console.log('Saved ' + rows.length + ' players for GW' + next.id);
+  console.log('Saved ' + count + ' players for GW' + out.gws.join(','));
 } catch (e) {
   // Shows up as a red message on the run page, so the reason is easy to see.
   console.log('::error title=Projections update failed::' + String(e && e.message || e).replace(/\s+/g, ' ').slice(0, 400));

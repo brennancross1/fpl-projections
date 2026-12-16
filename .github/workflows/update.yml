@@ -20,13 +20,9 @@ jobs:
           node-version: 22
       - name: Fetch projections
         run: node scripts/update.mjs
-      - name: Test reading FPL Form
-        continue-on-error: true
-        run: node scripts/probe-fplform.mjs
       - name: Save if changed
         run: |
           git add projections.json projections.txt projections.js
-          git add -f probe.json || true
           if git diff --cached --quiet; then
             echo "No change"
             exit 0
