@@ -13,7 +13,10 @@ async function getHtml() {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const res = await fetch(PAGE, { headers: { 'user-agent': UA, accept: 'text/html,application/xhtml+xml' } });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      if (!res.ok) {
+        const body = (await res.text()).replace(/\s+/g, ' ').slice(0, 160);
+        throw new Error('HTTP ' + res.status + ' from the Pundit page: ' + body);
+      }
       return await res.text();
     } catch (e) {
       lastErr = e;
@@ -40,6 +43,7 @@ function parseRecords(text) {
   return recs;
 }
 
+try {
 const html = await getHtml();
 const recs = parseRecords(html);
 if (!recs.length) throw new Error('No player records found on the page; leaving ' + OUT + ' unchanged.');
@@ -67,3 +71,8 @@ const data = list
 const out = { asOf: new Date().toISOString(), source: PAGE, gws, data };
 writeFileSync(OUT, JSON.stringify(out) + '\n');
 console.log('Saved ' + list.length + ' players for GW' + gws[0] + '-GW' + gws[gws.length - 1]);
+} catch (e) {
+  // Shows up as a red message on the run page, so the reason is easy to see.
+  console.log('::error title=Projections update failed::' + String(e && e.message || e).replace(/\s+/g, ' ').slice(0, 400));
+  process.exit(1);
+}
