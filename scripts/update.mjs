@@ -104,8 +104,9 @@ function parseForm(html, nextId) {
     if (vals.every(v => isNaN(v))) continue;
     // Their points assume the player appears. For the next match, weigh by the chance of appearing.
     const prob = cols.prob >= 0 ? parseFloat(cells[cols.prob]) : NaN;
-    if (!isNaN(prob) && prob >= 0 && prob <= 1 && !isNaN(vals[0])) vals[0] = vals[0] * prob;
-    rows.push({ n, t, vals: vals.map(v => isNaN(v) ? '' : String(Math.round(v * 10) / 10)) });
+    const okProb = !isNaN(prob) && prob >= 0 && prob <= 1;
+    if (okProb && !isNaN(vals[0])) vals[0] = vals[0] * prob;
+    rows.push({ n, t, vals: vals.map(v => isNaN(v) ? '' : String(Math.round(v * 10) / 10)), pct: okProb ? String(Math.round(prob * 100)) : '' });
   }
   if (rows.length < 250) throw new Error('only ' + rows.length + ' players found');
   return { gws, rows };
@@ -125,7 +126,7 @@ try {
     const form = parseForm(await getFormHtml(), next.id);
     data = form.rows
       .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
-      .map(r => r.n + '|' + r.t + '|' + r.vals.join(','))
+      .map(r => r.n + '|' + r.t + '|' + r.vals.join(',') + '|' + r.pct)
       .join('\n');
     count = form.rows.length;
     out = { asOf: new Date().toISOString(), label: 'FPL Form', source: FORM_URL, gws: form.gws, data };
@@ -136,14 +137,15 @@ try {
     for (const p of j.elements) {
       const v = parseFloat(p.ep_next);
       if (isNaN(v) || !teams[p.team] || !p.web_name || /[|\n]/.test(p.web_name)) continue;
-      rows.push({ n: p.web_name, t: teams[p.team], v: Math.round(v * 10) / 10 });
+      const cp = p.chance_of_playing_next_round;   // empty means no news, so assume fit
+      rows.push({ n: p.web_name, t: teams[p.team], v: Math.round(v * 10) / 10, pct: String(cp === null || cp === undefined ? 100 : cp) });
     }
     if (rows.length < 250) {
       throw new Error('Data looked incomplete (' + rows.length + ' players); leaving ' + OUT + ' unchanged.');
     }
     data = rows
       .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
-      .map(r => r.n + '|' + r.t + '|' + r.v)
+      .map(r => r.n + '|' + r.t + '|' + r.v + '|' + r.pct)
       .join('\n');
     count = rows.length;
     out = { asOf: new Date().toISOString(), label: 'the official FPL site', source: API, gws: [next.id], data };
