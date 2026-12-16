@@ -57,6 +57,8 @@ try {
     data
   };
   writeFileSync(OUT, JSON.stringify(out) + '\n');
+  // Script copy: lets a web page load the numbers with a <script> tag, which works where fetch() is blocked.
+  writeFileSync('projections.js', 'window.FPL_PROJECTIONS=' + JSON.stringify(out) + ';\n');
   // Plain text copy: easier for a person (or Claude) to read than JSON.
   writeFileSync('projections.txt', 'asOf: ' + out.asOf + '\nlabel: ' + out.label + '\ngameweeks: ' + out.gws.join(',') + '\n---\n' + data + '\n');
   console.log('Saved ' + rows.length + ' players for GW' + next.id);
