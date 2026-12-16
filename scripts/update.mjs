@@ -102,10 +102,9 @@ function parseForm(html, nextId) {
     seen.add(key);
     const vals = cols.pts.map(x => parseFloat(cells[x.i]));
     if (vals.every(v => isNaN(v))) continue;
-    // Their points assume the player appears. For the next match, weigh by the chance of appearing.
+    // Their points assume the player appears. Keep them as listed and save the chance of appearing separately.
     const prob = cols.prob >= 0 ? parseFloat(cells[cols.prob]) : NaN;
     const okProb = !isNaN(prob) && prob >= 0 && prob <= 1;
-    if (okProb && !isNaN(vals[0])) vals[0] = vals[0] * prob;
     rows.push({ n, t, vals: vals.map(v => isNaN(v) ? '' : String(Math.round(v * 10) / 10)), pct: okProb ? String(Math.round(prob * 100)) : '' });
   }
   if (rows.length < 250) throw new Error('only ' + rows.length + ' players found');

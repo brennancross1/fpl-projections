@@ -10,6 +10,6 @@ gameweek), refreshed automatically twice a day. My FPL tracker reads `projection
 ## Where the numbers come from
 
 The job first reads the FPL Form predicted-points table (next six gameweeks, which takes the opponent into account).
-For the next match it multiplies by the player's chance of appearing. If that page can't be read, or it doesn't line up
+Points are saved exactly as FPL Form lists them (they assume the player appears), together with the player's chance of appearing in the next match. If that page can't be read, or it doesn't line up
 with the next gameweek, it falls back to the official FPL site's own expected points for the next gameweek only.
 The run page shows a yellow warning when the fallback was used.
