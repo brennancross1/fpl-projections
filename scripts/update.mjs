@@ -120,12 +120,20 @@ try {
   if (!next) throw new Error('The FPL site shows no upcoming gameweek; leaving ' + OUT + ' unchanged.');
 
   const teams = Object.fromEntries(j.teams.map(t => [t.id, String(t.short_name || '').toUpperCase()]));
+  // Price, position and injury news come from the official data, matched by name and club.
+  const POS = { 1: 'GK', 2: 'DEF', 3: 'MID', 4: 'FWD' };
+  const meta = {};
+  for (const p of j.elements) {
+    const key = String(p.web_name) + '|' + teams[p.team];
+    if (!meta[key]) meta[key] = { cost: Number.isFinite(p.now_cost) ? (p.now_cost / 10).toFixed(1) : '', pos: POS[p.element_type] || '', news: String(p.news || '').replace(/[|\r\n,]+/g, ' ').trim().slice(0, 60) };
+  }
+  const extra = (n, t) => { const m = meta[n + '|' + t]; return m ? '|' + m.cost + '|' + m.pos + '|' + m.news : '|||'; };
   let out, data, count;
   try {
     const form = parseForm(await getFormHtml(), next.id);
     data = form.rows
       .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
-      .map(r => r.n + '|' + r.t + '|' + r.vals.join(',') + '|' + r.pct)
+      .map(r => r.n + '|' + r.t + '|' + r.vals.join(',') + '|' + r.pct + extra(r.n, r.t))
       .join('\n');
     count = form.rows.length;
     out = { asOf: new Date().toISOString(), label: 'FPL Form', source: FORM_URL, gws: form.gws, data };
@@ -144,7 +152,7 @@ try {
     }
     data = rows
       .sort((a, b) => a.t.localeCompare(b.t) || a.n.localeCompare(b.n))
-      .map(r => r.n + '|' + r.t + '|' + r.v + '|' + r.pct)
+      .map(r => r.n + '|' + r.t + '|' + r.v + '|' + r.pct + extra(r.n, r.t))
       .join('\n');
     count = rows.length;
     out = { asOf: new Date().toISOString(), label: 'the official FPL site', source: API, gws: [next.id], data };
