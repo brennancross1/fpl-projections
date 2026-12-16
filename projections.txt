@@ -1,4 +1,4 @@
-asOf: 2026-12-16T16:10:14.050Z
+asOf: 2026-12-16T23:40:22.273Z
 label: FPL Form
 gameweeks: 16,17,18,19,20,21
 ---
@@ -259,7 +259,7 @@ M.França|CRY|0,0,0,0,0,0|0|4.9|MID|Has joined Alverca on loan for the rest of t
 Mateta|CRY|3.8,4,4.6,4.1,4.5,3.8|93|6.4|FWD||40|1.11|0.01
 Matthews|CRY|2.7,2.7,2.8,2.6,2.7,2.7|1|3.9|GK||0|0|0
 McNeil|CRY|2.1,2,2.2,2,2.1,2|92|5.2|MID||40|0.12|0.09
-Mingueza|CRY|2.4,2.4,2.5,2.3,2.5,2.3|41|4.2|DEF|Unspecified injury - 75% chance of playing|33|0.02|0.03
+Mingueza|CRY|2.4,2.4,2.5,2.3,2.5,2.3|63|4.2|DEF||33|0.02|0.03
 Mitchell|CRY|2.8,2.9,3.1,2.8,3.1,2.7|60|4.2|DEF|Knee injury - 75% chance of playing|87|0.06|0.09
 Nketiah|CRY|1.7,1.7,2,1.8,1.9,1.7|47|5.3|FWD||20|0.61|0.18
 Osorio|CRY|2.4,2.4,2.7,2.4,2.6,2.4|76|5.4|MID||13|0.13|0.41
