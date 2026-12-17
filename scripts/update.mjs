@@ -185,6 +185,16 @@ try {
       .filter(f => f.event && f.event >= next.id && f.event <= 38)
       .map(f => ({ event: f.event, team_h: f.team_h, team_a: f.team_a, kickoff_time: f.kickoff_time }));
   }
+  // Keep the last version whose numbers were different, so the tracker can show what changed between two updates.
+  // It rolls forward only when the player data actually changed; a run that finds the same numbers keeps the older snapshot.
+  try {
+    const old = JSON.parse(readFileSync(OUT, 'utf8'));
+    const slim = (o) => ({ asOf: o.asOf, label: o.label, gws: o.gws, data: o.data, teams: o.teams });
+    if (old && old.label === out.label) {
+      if (old.data !== out.data) out.prev = slim(old);
+      else if (old.prev) out.prev = old.prev;
+    }
+  } catch (e) { /* no earlier file: nothing to compare */ }
   writeFileSync(OUT, JSON.stringify(out) + '\n');
   // Script copy: lets a web page load the numbers with a <script> tag, which works where fetch() is blocked.
   writeFileSync('projections.js', 'window.FPL_PROJECTIONS=' + JSON.stringify(out) + ';\n');
