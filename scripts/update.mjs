@@ -182,7 +182,7 @@ try {
         p: st.p, gf: st.gf, ga: st.ga, gf6: l6.reduce((a, g) => a + g[0], 0), ga6: l6.reduce((a, g) => a + g[1], 0), n6: l6.length, cs6: l6.filter(g => g[1] === 0).length };
     });
     out.fixtures = fx
-      .filter(f => f.event && f.event >= next.id && f.event <= next.id + 5)
+      .filter(f => f.event && f.event >= next.id && f.event <= 38)
       .map(f => ({ event: f.event, team_h: f.team_h, team_a: f.team_a, kickoff_time: f.kickoff_time }));
   }
   writeFileSync(OUT, JSON.stringify(out) + '\n');
