@@ -1,4 +1,4 @@
-asOf: 2026-12-17T23:39:42.064Z
+asOf: 2026-12-18T11:47:59.806Z
 label: FPL Form
 gameweeks: 16,17,18,19,20,21
 ---
@@ -76,7 +76,7 @@ Buonanotte|BHA|0,0,0,0,0,0|0|5.0|MID|Has joined Elche on loan for the rest of th
 Coppola|BHA|2.1,1.7,1.8,1.9,1.9,1.8|0|4.5|DEF||0|0|0
 Costinha|BHA|2.7,2.2,2.3,2.5,2.4,2.2|89|4.5|DEF||33|0.09|0.1
 Cozier-Duberry|BHA|0,0,0,0,0,0|0|5.0|MID|Has joined Middlesbrough on loan for the rest of the season|0|0|0
-David|BHA|2.2,1.8,1.8,2,2,1.8|2|5.9|FWD||0|1.64|0
+David|BHA|2.2,1.8,1.9,2,2,1.8|2|5.9|FWD||0|1.64|0
 De Cuyper|BHA|4.6,3.5,3.6,4.2,4.2,3.4|94|5.7|DEF||100|0.26|0.21
 Dunk|BHA|0,0,0,0,0,0|0|4.5|DEF|Hip injury - Unknown return date|60|0.01|0.02
 F.Kadıoğlu|BHA|3.4,2.7,2.8,3.2,3.1,2.7|91|4.3|DEF||73|0.02|0.05
@@ -92,7 +92,7 @@ Igor|BHA|0,0,0,0,0,0|0|4.5|DEF|Has joined Burnley permanently|0|0|0
 Kostoulas|BHA|3,2.5,2.5,2.7,2.8,2.5|94|5.4|FWD||73|0.35|0.03
 Minteh|BHA|2.6,2.2,2.2,2.4,2.4,2.2|53|5.8|MID||0|0.17|0.04
 Mitoma|BHA|0,0,0,0,0,0|0|5.9|MID|Hamstring injury - Unknown return date|0|0|0
-O'Riley|BHA|2,1.7,1.7,1.8,1.8,1.6|7|5.4|MID||0|2.52|0.09
+O'Riley|BHA|2,1.7,1.7,1.9,1.9,1.6|7|5.4|MID||0|2.52|0.09
 Oriola|BHA|1.2,1.1,1.1,1.1,1.1,1.1|0|4.3|MID||0|0|0
 Osman|BHA|1.6,1.3,1.4,1.4,1.4,1.3|23|4.9|MID||0|0.08|0.2
 Steele|BHA|2.9,2.8,2.8,2.9,2.8,2.7|7|3.8|GK||0|0|0
@@ -121,7 +121,7 @@ Hill|BOU|4.5,4,3.9,4.3,3.9,4.5|95|5.9|DEF||100|0.07|0.07
 J.Araujo|BOU|0,0,0,0,0,0|0|4.4|DEF|Thigh injury - Unknown return date|0|0|0
 Jebbison|BOU|1.5,1.3,1.3,1.4,1.2,1.5|4|4.9|FWD||0|0.29|0
 Kluivert|BOU|3.5,3,3,3.4,2.9,3.7|93|5.9|MID||67|0.34|0.16
-Kroupi.Jr|BOU|2.9,2.4,2.3,2.6,2.2,2.9|94|7.3|MID||13|0.59|0.16
+Kroupi.Jr|BOU|2.9,2.4,2.3,2.7,2.2,2.9|94|7.3|MID||13|0.59|0.16
 Milosavljević|BOU|2.2,1.9,1.8,2,1.8,2.1|0|4.9|DEF||0|0|0
 Petrović|BOU|3.5,2.8,2.7,3.1,2.7,3.2|94|4.5|GK||100|0|0
 Rayan|BOU|4,3.5,3.4,3.8,3.3,4.1|91|6.3|MID||100|0.26|0.09
@@ -156,7 +156,7 @@ M.Sangaré|BRE|3.1,3.3,3.3,3.3,3.1,3.2|90|5.2|MID||73|0.07|0.09
 Milambo|BRE|2.2,2.2,2.2,2.3,1.9,2.2|18|5.0|MID||0|0|0
 Nunes|BRE|1.9,1.9,1.8,1.9,1.7,1.9|1|4.5|MID||0|0|0
 O.Dango|BRE|3.7,3.5,3.5,3.7,3,3.6|95|6.3|MID||73|0.24|0.15
-Schade|BRE|3.1,3,2.9,3.1,2.4,3|95|5.8|MID||67|0.35|0.07
+Schade|BRE|3.1,3,2.9,3.2,2.4,3|95|5.8|MID||67|0.35|0.07
 Schuster|BRE|0,0,0,0,0,0|0|4.3|DEF|Knock - Unknown return date|20|0.03|0.16
 Thiago|BRE|4.3,4,4.1,4.4,3.4,4.3|93|7.7|FWD||80|0.53|0.12
 Valdimarsson|BRE|2.6,2.5,2.5,2.5,2.4,2.5|6|4.4|GK||0|0|0
@@ -173,7 +173,7 @@ Chavarria|CHE|2.6,2.3,2.2,2.4,2.1,2.5|89|4.9|DEF||53|0.01|0.07
 Colwill|CHE|3.3,3,3.1,3.3,2.9,3.5|94|4.8|DEF||87|0.13|0.03
 D.Essugo|CHE|0,0,0,0,0,0|0|4.5|MID|Has joined RC Strasbourg on loan for the rest of the season|0|0|0
 Emegha|CHE|0,0,0,0,0,0|0|4.9|FWD|Hamstring injury - Unknown return date|20|1.11|0
-Estêvão|CHE|1.9,1.8,1.8,1.8,1.7,2|85|6.3|MID||13|0.2|0.27
+Estêvão|CHE|1.9,1.8,1.8,1.9,1.7,2|85|6.3|MID||13|0.2|0.27
 Fofana|CHE|2.9,2.8,2.8,2.9,2.7,3|39|5.0|DEF||53|0.03|0.02
 Gittens|CHE|1.7,1.6,1.6,1.6,1.5,1.7|0|5.8|MID||0|0|0
 Gusto|CHE|2.1,1.9,1.9,2.1,1.8,2.3|80|4.7|DEF||27|0.04|0.1
@@ -264,7 +264,7 @@ Mitchell|CRY|2.8,2.9,3.1,2.8,3.1,2.7|60|4.2|DEF|Knee injury - 75% chance of play
 Nketiah|CRY|1.7,1.7,2,1.8,1.9,1.7|47|5.3|FWD||20|0.61|0.18
 Osorio|CRY|2.4,2.4,2.7,2.4,2.6,2.4|76|5.4|MID||13|0.13|0.41
 Richards|CRY|3.3,3.1,3.1,3.1,3.1,3.1|95|4.8|DEF||100|0.02|0.01
-Sarr|CRY|2.7,2.7,3,2.7,3,2.5|28|6.2|MID|Groin injury - Expected back 13 Dec|0|0|0.06
+Sarr|CRY|2.7,2.7,3,2.7,3,2.5|28|6.1|MID|Groin injury - Expected back 13 Dec|0|0|0.06
 Sosa|CRY|0,0,0,0,0,0|0|4.5|DEF|Has joined FC Cologne on loan for the rest of the season|0|0|0
 Strand Larsen|CRY|2.2,2.2,2.5,2.3,2.5,2.2|77|5.9|FWD||53|0.33|0.07
 Timber|CRY|2.2,2.2,2.4,2.2,2.3,2.2|76|4.9|MID||47|0.07|0.06
@@ -336,7 +336,7 @@ Burstow|HUL|0,0,0,0,0,0|0|4.5|FWD|Has joined Sheffield Wednesday on loan for the
 Butland|HUL|2.8,2.8,3,2.9,2.8,2.8|5|4.4|GK||0|0|0
 Cartwright|HUL|0,0,0,0,0,0|0|4.0|GK|Has joined Grimsby Town on loan for the rest of the season|0|0|0
 Cho|HUL|1.8,1.9,2,1.9,1.9,1.8|75|5.0|MID||20|0.32|0.26
-Coyle|HUL|2,2.2,2.4,2.2,2.2,2.2|89|4.0|DEF||87|0.03|0.01
+Coyle|HUL|2,2.2,2.5,2.2,2.2,2.2|89|4.0|DEF||87|0.03|0.01
 Crooks|HUL|2.1,2.2,2.2,2.1,2.1,2|92|4.3|MID||60|0.04|0.02
 Destan|HUL|0,0,0,0,0,0|0|4.5|FWD|Has joined Konyaspor permanently|0|0|0
 Dowell|HUL|1.3,1.3,1.4,1.3,1.3,1.3|1|4.3|MID||0|0|0
@@ -376,7 +376,7 @@ Al-Hamadi|IPS|0,0,0,0,0,0|0|5.0|FWD|Has joined Sheffield Wednesday on loan for t
 Burns|IPS|0,0,0,0,0,0|0|5.0|MID|Has joined Leicester City permanently|0|0|0
 Button|IPS|2.7,2.8,2.7,2.7,2.8,2.8|0|3.9|GK||0|0|0
 Clarke|IPS|1.8,2.1,2,1.7,2.2,1.8|94|5.2|MID||20|0.25|0.15
-Davis|IPS|2.8,3.3,3.2,2.7,3.5,2.8|94|4.0|DEF||100|0.13|0.06
+Davis|IPS|2.8,3.3,3.2,2.7,3.5,2.8|94|3.9|DEF||100|0.13|0.06
 Diop|IPS|2.5,2.6,2.4,2.3,2.6,2.4|94|3.8|DEF||100|0.01|0.01
 Emersonn|IPS|2.3,2.5,2.5,2.1,2.7,2.2|90|5.3|FWD||93|0.34|0.03
 Enciso|IPS|3,3.4,3.3,2.8,3.6,3|90|5.5|MID||100|0.2|0.2
@@ -532,7 +532,7 @@ Lacey|MUN|1.2,1.5,1.6,1.4,1.5,1.4|43|4.9|MID||0|0.46|0.16
 Lammens|MUN|3,3.1,3.3,3,3.2,3.1|94|4.7|GK||100|0|0
 Maguire|MUN|2.7,3.2,3.4,2.9,3.3,2.9|94|4.5|DEF||87|0.11|0.05
 Mainoo|MUN|2.7,2.9,2.9,2.6,2.8,2.7|82|5.5|MID||60|0.05|0.09
-Martinez|MUN|2.1,2.5,2.7,2.2,2.5,2.3|7|4.8|DEF|Unspecified injury - 25% chance of playing|67|0.03|0.1
+Martinez|MUN|2.1,2.5,2.7,2.2,2.5,2.3|22|4.8|DEF|Unspecified injury - 50% chance of playing|67|0.03|0.1
 Mazraoui|MUN|1.7,2,2.1,1.8,2,1.8|47|4.3|DEF||13|0.08|0.04
 Mbeumo|MUN|3.5,4.5,4.7,3.9,4.5,4|95|7.6|MID||87|0.51|0.18
 Mount|MUN|2.2,2.5,2.5,2.2,2.3,2.2|81|5.4|MID||20|0.34|0.11
@@ -617,12 +617,12 @@ Ballard|SUN|3.6,3.2,3.2,3.8,3.4,3.1|79|4.7|DEF|Hamstring injury - Expected back 
 Brobbey|SUN|3.2,2.8,2.8,3.2,2.9,2.7|89|5.6|FWD||53|0.57|0.02
 Browne|SUN|0,0,0,0,0,0|0|4.5|MID|Ankle injury - Unknown return date|0|0|0
 Danso|SUN|2.9,2.7,2.6,2.9,2.6,2.5|74|5.0|DEF||53|0.04|0.03
-Diarra|SUN|2,1.8,1.8,2.1,1.9,1.8|84|5.3|MID||0|0.08|0.18
-E.Le Fée|SUN|0,0,0,0,0,0|0|5.6|MID|Knee injury - Unknown return date|80|0.35|0.17
+Diarra|SUN|2,1.7,1.6,1.9,1.6,1.5|84|5.3|MID||0|0.08|0.18
+E.Le Fée|SUN|4.4,4,3.9,4.5,4.2,3.9|27|5.6|MID|Knee injury - 50% chance of playing|80|0.35|0.17
 Ellborg|SUN|2.7,2.7,2.7,2.9,2.6,2.7|7|4.4|GK||0|0|0
-Fofana|SUN|1.8,1.6,1.6,1.8,1.6,1.6|46|5.3|MID||0|0.19|0.01
+Fofana|SUN|1.8,1.6,1.6,1.8,1.6,1.5|46|5.3|MID||0|0.19|0.01
 Hjelde|SUN|0,0,0,0,0,0|0|4.0|DEF|Has joined KV Mechelen on loan for the rest of the season|0|0|0
-Hume|SUN|3.5,3.1,3.1,3.8,3.4,3|94|4.1|DEF||80|0.12|0.1
+Hume|SUN|3.4,2.9,2.9,3.5,3.1,2.8|94|4.1|DEF||80|0.12|0.1
 Isidor|SUN|2.8,2.6,2.6,2.9,2.7,2.6|61|5.3|FWD|Hamstring injury - 75% chance of playing|40|0.53|0.03
 J.Angulo|SUN|1.3,1.2,1.2,1.3,1.2,1.2|3|4.4|FWD||0|0|0
 Jocelin.T|SUN|1.7,1.6,1.6,1.7,1.6,1.5|13|4.9|MID||0|0|0.11
