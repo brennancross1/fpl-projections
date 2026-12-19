@@ -185,6 +185,8 @@ try {
       .filter(f => f.event && f.event >= next.id && f.event <= 38)
       .map(f => ({ event: f.event, team_h: f.team_h, team_a: f.team_a, kickoff_time: f.kickoff_time }));
   }
+  // Official deadline for every gameweek, so the tracker moves on the moment one passes.
+  out.deadlines = Object.fromEntries(j.events.filter(e => e.deadline_time).map(e => [e.id, e.deadline_time]));
   // Keep the last version whose numbers were different, so the tracker can show what changed between two updates.
   // It rolls forward only when the player data actually changed; a run that finds the same numbers keeps the older snapshot.
   try {
