@@ -141,9 +141,9 @@ try {
     const games = (tstat[p.team] || {}).p || 0;
     const sec = games > 0 && Number.isFinite(p.starts) ? Math.round(Math.min(1, p.starts / games) * 100) : '';
     const num = (v) => { const x = parseFloat(v); return Number.isFinite(x) ? String(Math.round(x * 100) / 100) : ''; };
-    if (!meta[key]) meta[key] = { cost: Number.isFinite(p.now_cost) ? (p.now_cost / 10).toFixed(1) : '', pos: POS[p.element_type] || '', news: String(p.news || '').replace(/[|\r\n,]+/g, ' ').trim().slice(0, 60), sec, xg: num(p.expected_goals_per_90), xa: num(p.expected_assists_per_90) };
+    if (!meta[key]) meta[key] = { cost: Number.isFinite(p.now_cost) ? (p.now_cost / 10).toFixed(1) : '', pos: POS[p.element_type] || '', news: String(p.news || '').replace(/[|\r\n,]+/g, ' ').trim().slice(0, 100), newsAt: p.news && p.news_added ? String(p.news_added).slice(0, 16) + 'Z' : '', sec, xg: num(p.expected_goals_per_90), xa: num(p.expected_assists_per_90) };
   }
-  const extra = (n, t) => { const m = meta[n + '|' + t]; return m ? '|' + m.cost + '|' + m.pos + '|' + m.news + '|' + m.sec + '|' + m.xg + '|' + m.xa : '||||||'; };
+  const extra = (n, t) => { const m = meta[n + '|' + t]; return m ? '|' + m.cost + '|' + m.pos + '|' + m.news + '|' + m.sec + '|' + m.xg + '|' + m.xa + '|' + m.newsAt : '|||||||'; };
   let out, data, count;
   try {
     const form = parseForm(await getFormHtml(), next.id);
