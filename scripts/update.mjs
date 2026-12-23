@@ -2,7 +2,8 @@
 // 1. Preferred: the FPL Form predicted-points table (next six gameweeks, takes the opponent into account).
 // 2. Fallback: the official FPL site's own expected points (next gameweek only, mostly form-based).
 // If anything looks wrong it stops without touching the existing file, so the last good numbers stay.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { fetchLeagues, parseIds } from './leagues.mjs';
 
 const API = 'https://fantasy.premierleague.com/api/bootstrap-static/';
 const FIX_API = 'https://fantasy.premierleague.com/api/fixtures/';
@@ -187,6 +188,19 @@ try {
   }
   // Official deadline for every gameweek, so the tracker moves on the moment one passes.
   out.deadlines = Object.fromEntries(j.events.filter(e => e.deadline_time).map(e => [e.id, e.deadline_time]));
+  // Who owns whom in the mini-leagues listed in leagues.txt (counts only). If it cannot be read this time, the last saved counts stay.
+  try {
+    const ids = parseIds((process.env.FPL_LEAGUES || '') + ' ' + (existsSync('leagues.txt') ? readFileSync('leagues.txt', 'utf8') : ''));
+    if (ids.length && !process.env.SOURCE_FILE) {
+      const lg = await fetchLeagues(ids, j, teams);
+      if (lg.length) { out.leagues = lg; console.log('League ownership saved for ' + lg.map(l => l.name + ' (' + l.n + ' squads, GW' + l.gw + ')').join(', ')); }
+      else {
+        try { const o = JSON.parse(readFileSync(OUT, 'utf8')); if (o && o.leagues) out.leagues = o.leagues; } catch (e) {}
+      }
+    }
+  } catch (e) {
+    console.log('::warning title=League ownership not saved::' + String(e && e.message || e).replace(/\s+/g, ' ').slice(0, 300));
+  }
   // Keep the last version whose numbers were different, so the tracker can show what changed between two updates.
   // It rolls forward only when the player data actually changed; a run that finds the same numbers keeps the older snapshot.
   try {

@@ -1,0 +1,3 @@
+# FPL mini-league codes (classic leagues), one per line or separated by commas.
+# The update reads who owns whom in these leagues and saves counts only: no manager or team names.
+619716
