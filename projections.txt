@@ -1,4 +1,4 @@
-asOf: 2026-12-23T19:25:44.582Z
+asOf: 2026-12-23T23:44:23.930Z
 label: FPL Form
 gameweeks: 17,18,19,20,21,22
 ---
@@ -49,7 +49,7 @@ Goretzka|AVL|0,0,0,0,1.9,1.8|0|5.9|MID|Unspecified injury - Expected back 16 Jan
 Harwood-Bellis|AVL|3.4,2.6,2.4,2.8,3,2.7|88|4.5|DEF||38|0.04|0.05|
 Iling Jr|AVL|0,0,0,0,0,0|0|5.0|MID|Has joined Bolton Wanderers on loan for the rest of the season|0|0|0|2026-08-17T13:52Z
 Kamara|AVL|3.2,3,3,3.1,3.1,3.1|93|4.9|MID||94|0.03|0.03|
-Lindelöf|AVL|3.1,2.6,2.6,2.9,3.1,2.9|10|4.5|DEF|Hamstring injury - Expected back 2 Jan|88|0.04|0.02|2026-12-13T18:00Z
+Lindelöf|AVL|3.1,2.6,2.6,2.9,3.1,2.9|9|4.5|DEF|Hamstring injury - Expected back 2 Jan|88|0.04|0.02|2026-12-13T18:00Z
 Lynch|AVL|0,0,0,0,0,0|0|4.5|MID|Has joined Oxford United on loan until January|0|0|0|2026-09-04T12:35Z
 M.Bizot|AVL|3,2.4,2.8,3,2.7,2.9|7|4.5|GK||6|0|0|
 Maatsen|AVL|4.1,3.4,3.2,3.6,3.8,3.5|97|4.4|DEF||81|0.07|0.07|
@@ -268,7 +268,7 @@ Richards|CRY|3.3,3.4,3.4,3.5,3.4,4|97|4.8|DEF||100|0.02|0.01|
 Sarr|CRY|0,2.5,2.2,2.4,2.1,2.5|0|6.1|MID|Groin injury - Unknown return date|0|0|0.06|2026-10-27T10:30Z
 Sosa|CRY|0,0,0,0,0,0|0|4.5|DEF|Has joined FC Cologne on loan for the rest of the season|0|0|0|2026-09-02T16:03Z
 Strand Larsen|CRY|1.8,2.4,2.4,2.6,2.3,2.7|30|5.9|FWD|Ankle injury - 75% chance of playing|50|0.33|0.07|2026-12-23T17:30Z
-Timber|CRY|1.6,1.8,1.8,2,2,2.4|8|4.9|MID|Ankle injury - Expected back 2 Jan|44|0.07|0.06|2026-12-18T15:00Z
+Timber|CRY|1.6,1.8,1.8,2,2,2.4|7|4.9|MID|Ankle injury - Expected back 2 Jan|44|0.07|0.06|2026-12-18T15:00Z
 Tomiyasu|CRY|1.4,1.5,1.5,1.6,1.5,1.9|6|4.3|DEF||13|0|0.01|
 Uche|CRY|0,0,0,0,0,0|0|5.0|FWD|has returned to Getafe CF|0|0|0|2026-07-23T12:18Z
 Wharton|CRY|3,3.4,3.3,3.3,3.1,3.4|98|5.3|MID||100|0.04|0.11|
@@ -550,7 +550,7 @@ A.Murphy|NEW|0,0,0,0,0,0|0|4.0|DEF|Has joined FC Kaiserslautern on loan for the 
 Bamba|NEW|1.2,1.3,1.2,1.2,1.3,1.1|54|4.7|MID||0|0.06|0.06|
 Barnes|NEW|4.6,5.1,4.5,4.7,5.1,4|98|6.6|MID||100|0.33|0.12|
 Bernardinho Cá|NEW|1.1,1.2,1.1,1.1,1.2,1|5|4.5|FWD||0|0|0|
-Botman|NEW|2.5,2.9,2.8,2.8,3,2.6|35|5.0|DEF||44|0.03|0.03|
+Botman|NEW|2.5,2.9,2.8,2.8,3,2.6|56|5.0|DEF||44|0.03|0.03|
 Burn|NEW|2.8,3.3,3.2,3.2,3.4,3|26|4.8|DEF|Ankle injury - 50% chance of playing|56|0.06|0.03|2026-12-19T14:00Z
 Dedić|NEW|1.7,2.1,2,2.1,2.3,2|39|4.3|DEF|Hamstring injury - 75% chance of playing|56|0.02|0.05|2026-12-19T21:30Z
 Elanga|NEW|2.3,2.7,2.4,2.5,2.7,2.2|75|6.0|MID||44|0.17|0.12|
@@ -615,7 +615,7 @@ Yates|NFO|1.7,1.7,1.9,1.9,1.6,1.9|81|4.3|MID||31|0.15|0.01|
 Adingra|SUN|0,0,0,0,0,0|0|4.9|MID|Has joined Ajax on loan for the rest of the season|0|0|0|2026-08-20T14:00Z
 Ahoka|SUN|3.7,3.6,3.8,3.6,3.5,3.9|91|4.4|MID||38|0.08|0.06|
 Alderete|SUN|1.8,1.8,2.8,2.4,2.1,3.3|24|4.8|DEF|Illness - 75% chance of playing|13|0.01|0.01|2026-11-30T18:00Z
-Ballard|SUN|2.3,2.1,3.3,3,2.9,4.6|11|4.7|DEF|Hamstring injury - Expected back 2 Jan|31|0.06|0.03|2026-09-25T21:30Z
+Ballard|SUN|2.3,2.1,3.3,3,2.9,4.6|10|4.7|DEF|Hamstring injury - Expected back 2 Jan|31|0.06|0.03|2026-09-25T21:30Z
 Brobbey|SUN|0,3.1,3.4,3,3,3.8|0|5.6|FWD|Unspecified injury - Unknown return date|50|0.57|0.02|2026-12-20T13:30Z
 Browne|SUN|0,1.1,1.2,1.1,1.1,1.2|0|4.5|MID|Ankle injury - Unknown return date|0|0|0|2026-12-15T19:00Z
 Danso|SUN|3.6,3.1,4.5,3.5,3.1,4.6|91|5.0|DEF||56|0.07|0.03|
