@@ -1,36 +1,36 @@
-asOf: 2026-12-27T11:45:29.431Z
+asOf: 2026-12-27T23:38:57.360Z
 label: FPL Form
 gameweeks: 18,19,20,21,22,23
 ---
-Arrizabalaga|ARS|3.4,3.7,3.4,3.6,3.4,2.8|6|4.9|GK||0|0|0|
-Bruno G.|ARS|3.5,4.2,3.8,3.8,3.7,3.2|97|6.7|MID||63|0.17|0.1|
-Calafiori|ARS|3.7,5,4.5,4.2,4.5,3.2|69|5.5|DEF||81|0.11|0.1|
-Dowman|ARS|1.4,1.7,1.5,1.6,1.5,1.4|49|5.2|MID||0|0|0.17|
-Eze|ARS|2.7,3.4,2.9,3,2.8,2.4|85|6.2|MID||31|0.28|0.11|
+Arrizabalaga|ARS|3.4,3.6,3.4,3.6,3.4,2.8|5|4.9|GK||0|0|0|
+Bruno G.|ARS|3.2,4.2,3.8,3.8,3.7,3.2|78|6.7|MID||63|0.17|0.1|
+Calafiori|ARS|3.8,5,4.4,4.2,4.4,3.1|74|5.5|DEF||88|0.1|0.1|
+Dowman|ARS|2.2,2.6,2.3,2.4,2.2,2|59|5.2|MID||6|0.43|0.1|
+Eze|ARS|2.5,3.2,2.7,2.8,2.6,2.2|85|6.2|MID||31|0.27|0.11|
 Fábio Vieira|ARS|0,0,0,0,0,0|0|5.5|MID|Has joined Hamburger SV permanently|0|0|0|2026-09-02T16:00Z
 G.Jesus|ARS|0,0,0,0,0,0|0|5.9|FWD|Has joined FC Barcelona permanently|0|0|0|2026-09-02T16:00Z
-Gabriel|ARS|4.5,5.5,4.9,4.9,4.9,3.7|97|8.4|DEF||100|0.13|0.02|
-Gyökeres|ARS|2.6,3.3,2.8,3,2.7,2.4|68|6.9|FWD||13|0.54|0.31|
-Havertz|ARS|3.6,4.4,3.9,4,3.7,3.3|97|7.5|FWD||88|0.38|0.07|
-Hincapie|ARS|3,3.3,3,3.2,3,2.5|86|5.2|DEF||13|0.04|0.07|
-J.Timber|ARS|3.3,4.5,3.9,3.7,3.9,2.7|76|6.5|DEF||38|0.09|0.1|
-Konsa|ARS|3.8,4.6,4.2,4.1,4.2,3.1|86|4.5|DEF||75|0.05|0.01|
-Lewis-Skelly|ARS|1.5,1.9,1.7,1.7,1.7,1.4|52|5.2|MID||38|0.04|0.12|
-Madueke|ARS|3.5,4.2,3.8,3.8,3.7,3.2|96|6.2|MID||63|0.21|0.22|
+Gabriel|ARS|5.1,6.1,5.5,5.4,5.5,4.3|97|8.4|DEF||100|0.12|0.02|
+Gyökeres|ARS|2.3,3,2.6,2.7,2.4,2.1|74|6.9|FWD||13|0.54|0.3|
+Havertz|ARS|3.9,4.8,4.2,4.3,4,3.6|98|7.5|FWD||94|0.4|0.07|
+Hincapie|ARS|2.9,3.2,2.9,3.1,2.9,2.4|81|5.2|DEF||13|0.04|0.09|
+J.Timber|ARS|3.3,4.4,3.9,3.6,3.9,2.7|78|6.5|DEF||38|0.09|0.1|
+Konsa|ARS|3.6,4.6,4.4,4.3,4.4,3.4|61|4.5|DEF||75|0.05|0.01|
+Lewis-Skelly|ARS|1.4,1.7,1.7,1.6,1.7,1.4|36|5.2|MID||38|0.04|0.12|
+Madueke|ARS|3.2,3.9,3.4,3.5,3.3,2.9|93|6.2|MID||63|0.21|0.21|
 Martinelli|ARS|0,0,0,0,0,0|0|6.3|MID|Has joined Al Hilal permanently|0|0|0|2026-09-04T12:34Z
-Merino|ARS|2.2,2.9,2.5,2.5,2.4,2|75|5.6|MID||19|0.36|0.16|
-Meslier|ARS|3.4,3.6,3.3,3.6,3.3,2.8|1|4.9|GK||0|0|0|
-Mosquera|ARS|2.3,2.8,2.6,2.6,2.7,2.2|4|5.0|DEF||13|0|0.01|
+Merino|ARS|2.7,3.2,2.9,2.9,2.8,2.4|88|5.6|MID||25|0.29|0.18|
+Meslier|ARS|3.4,3.6,3.3,3.6,3.3,2.8|2|4.9|GK||0|0|0|
+Mosquera|ARS|2.3,2.7,2.5,2.6,2.7,2.1|3|5.0|DEF||13|0|0.01|
 Nelson|ARS|0,0,0,0,0,0|0|5.5|MID|has departed the club as a free agent.|0|0|0|2026-08-29T00:33Z
 Nwaneri|ARS|0,0,0,0,0,0|0|5.4|MID|Has joined Borussia Dortmund on loan for the rest of the season|0|0|0|2026-09-02T16:01Z
-Ødegaard|ARS|3.9,4.8,4.2,4.2,4,3.4|97|6.8|MID||100|0.26|0.26|
-Raya|ARS|3.8,4.4,4.1,4,4.1,3|94|6.2|GK||100|0|0|
-Rice|ARS|4.1,4.8,4.3,4.4,4.1,3.7|94|7.4|MID||88|0.05|0.24|
-Saka|ARS|3.3,4.5,4.9,5.4,5.3,4.6|21|9.4|MID|Thigh injury - Expected back 30 Dec|44|0.55|0.18|2026-10-21T20:30Z
-Saliba|ARS|3.9,4.8,4.5,4.6,4.6,3.6|42|5.9|DEF||13|0.13|0|
-Tzolis|ARS|3.3,4.1,3.6,3.7,3.5,3|88|6.0|MID||63|0.13|0.2|
-White|ARS|3.9,5,4.4,4.3,4.3,3.2|80|5.2|DEF||63|0.02|0.23|
-Zubimendi|ARS|1.8,2.2,2,2,1.9,1.7|75|5.2|MID||0|0.18|0.05|
+Ødegaard|ARS|4.1,5,4.4,4.4,4.2,3.6|97|6.8|MID||100|0.24|0.27|
+Raya|ARS|4.4,5,4.7,4.6,4.6,3.6|94|6.2|GK||100|0|0|
+Rice|ARS|4,4.8,4.2,4.4,4.1,3.7|95|7.4|MID||94|0.04|0.23|
+Saka|ARS|3.2,4.4,4.9,5.3,5.3,4.6|17|9.4|MID|Thigh injury - Expected back 30 Dec|44|0.55|0.18|2026-10-21T20:30Z
+Saliba|ARS|4.6,5.3,4.9,4.9,4.9,3.9|77|5.9|DEF||19|0.09|0|
+Tzolis|ARS|3.3,4.1,3.6,3.7,3.5,3|90|6.0|MID||69|0.13|0.19|
+White|ARS|4.1,5.1,4.5,4.4,4.5,3.4|70|5.2|DEF||69|0.02|0.21|
+Zubimendi|ARS|1.7,2.1,2,2.1,2,1.8|50|5.2|MID||0|0.18|0.05|
 A.García|AVL|0,0,0,0,0,0|0|4.0|DEF|Has joined Getafe on loan for the rest of the season|0|0|0|2026-10-21T13:24Z
 Abraham|AVL|1.5,1.4,1.5,1.6,1.5,1.8|2|5.5|FWD||0|0|0|
 Alysson|AVL|2.6,2.6,2.9,3.2,3,3.7|43|5.1|MID|Unspecified injury - 75% chance of playing|50|0.35|0.03|2026-12-26T12:00Z
@@ -39,7 +39,7 @@ Barkley|AVL|1.9,1.8,1.9,2,1.9,2.2|85|4.8|MID||31|0.12|0.05|
 Bogarde|AVL|1.4,1.4,1.4,1.6,1.5,1.8|6|4.8|MID||0|0|0|
 Buendía|AVL|3,2.9,3.1,3.3,3.1,3.7|90|5.6|MID||63|0.22|0.22|
 Burrowes|AVL|1.1,1.1,1.1,1.1,1.1,1.2|0|4.3|MID||0|0|0|
-Cash|AVL|2.8,2.6,2.9,3.1,2.9,3.7|92|4.3|DEF||69|0.03|0.07|
+Cash|AVL|2.8,2.6,2.9,3.2,2.9,3.7|92|4.3|DEF||69|0.03|0.07|
 Cissé|AVL|1.5,1.5,1.8,2.1,2.1,2.7|11|4.5|DEF||0|0|0|
 Digne|AVL|0,0,0,0,0,0|0|4.5|DEF|Has joined Paris Saint-Germain permanently|0|0|0|2026-08-10T14:03Z
 Garnacho|AVL|1.7,1.6,1.7,1.9,1.8,2.2|3|5.6|MID||0|0.24|0.13|
@@ -49,25 +49,25 @@ Goretzka|AVL|0,0,0,1.6,1.7,2.3|0|5.9|MID|Unspecified injury - Expected back 16 J
 Harwood-Bellis|AVL|2.8,2.6,2.9,3.2,2.9,3.8|89|4.5|DEF||44|0.04|0.04|
 Iling Jr|AVL|0,0,0,0,0,0|0|5.0|MID|Has joined Bolton Wanderers on loan for the rest of the season|0|0|0|2026-08-17T13:52Z
 Kamara|AVL|3.1,3.1,3.2,3.2,3.2,3.5|94|4.9|MID||100|0.03|0.03|
-Lindelöf|AVL|2,2,2.6,3,3,3.7|9|4.5|DEF|Hamstring injury - Expected back 2 Jan|88|0.04|0.02|2026-12-13T18:00Z
+Lindelöf|AVL|2,2,2.6,3,3,3.7|7|4.5|DEF|Hamstring injury - Expected back 2 Jan|88|0.04|0.02|2026-12-13T18:00Z
 Lynch|AVL|0,0,0,0,0,0|0|4.5|MID|Has joined Oxford United on loan until January|0|0|0|2026-09-04T12:35Z
 M.Bizot|AVL|2.3,2.7,2.9,2.6,2.8,3|7|4.5|GK||6|0|0|
 Maatsen|AVL|3.4,3.3,3.7,3.9,3.6,4.5|97|4.4|DEF||88|0.07|0.07|
 Madjo|AVL|1.7,1.6,1.7,1.9,1.8,2.2|60|5.3|FWD||0|1.17|0.2|
-Manzambi|AVL|4.5,4.2,4.5,4.8,4.5,5.6|92|6.3|MID||81|0.28|0.23|
+Manzambi|AVL|4.5,4.2,4.5,4.9,4.5,5.6|92|6.3|MID||81|0.28|0.23|
 Mbaye|AVL|2,1.9,2,2.1,2,2.4|84|6.0|MID||6|0.16|0.2|
 McGinn|AVL|4,3.7,3.9,4.3,4,4.8|97|5.3|MID||94|0.25|0.17|
 Mings|AVL|2.9,2.9,3.2,3.3,3.1,3.8|77|4.4|DEF||38|0.03|0.01|
 N.Jackson|AVL|4.2,3.9,4.2,4.6,4.3,5.4|94|7.0|FWD||100|0.52|0.1|
 Nedeljkovic|AVL|0,0,0,0,0,0|0|4.0|DEF|Has joined Rangers on loan for the rest of the season|0|0|0|2026-08-19T13:56Z
 Onana|AVL|0,1.5,1.5,1.7,1.8,2.2|0|4.9|MID|Knee injury - Unknown return date|0|0|0|2026-07-23T12:01Z
-Pau|AVL|2.8,2.8,3.1,3.5,3.1,4.1|74|4.4|DEF||69|0.12|0.06|
+Pau|AVL|2.8,2.7,3.1,3.5,3.1,4.1|74|4.4|DEF||69|0.12|0.06|
 Rowe|AVL|1.4,1.3,1.4,1.5,1.4,1.7|0|4.0|DEF||0|0|0|
 Ruggeri|AVL|1.7,1.7,2,2.1,2,2.4|43|4.3|DEF||13|0.02|0.01|
 Suzuki|AVL|3.2,3.7,4,3.6,3.9,4.1|94|5.1|GK||100|0|0|
 Wan-Bissaka|AVL|2.3,2.1,2.4,2.6,2.3,3|54|4.5|DEF||25|0|0.03|
 Watkins|AVL|0,0,0,0,0,0|0|7.8|FWD|Has joined Al Hilal permanently|0|0|0|2026-09-01T13:15Z
-Wright|AVL|2.6,2.9,3.2,3,3.1,3.4|1|4.0|GK||0|0|0|
+Wright|AVL|2.6,2.9,3.1,3,3.1,3.4|1|4.0|GK||0|0|0|
 Andrés|BHA|3.3,3.4,3.4,3.2,3.1,3.2|94|5.5|MID||75|0.09|0.05|
 Ayari|BHA|3.1,3.2,3.3,3,2.9,3|89|5.2|MID||75|0.31|0.07|
 Azeez|BHA|1.6,1.7,1.8,1.7,1.8,1.8|8|5.5|MID||0|0|0|
@@ -77,12 +77,12 @@ Coppola|BHA|1.3,1.4,1.4,1.2,1.3,1.3|0|4.5|DEF||0|0|0|
 Costinha|BHA|2.1,2.2,2.1,1.9,1.9,1.9|82|4.5|DEF||31|0.09|0.1|
 Cozier-Duberry|BHA|0,0,0,0,0,0|0|5.0|MID|Has joined Middlesbrough on loan for the rest of the season|0|0|0|2026-09-02T15:38Z
 David|BHA|1.7,1.8,1.8,1.7,1.7,1.8|2|5.9|FWD||0|1.64|0|
-De Cuyper|BHA|5.1,5.6,5.5,4.5,4.8,4.7|97|5.8|DEF||100|0.26|0.24|
+De Cuyper|BHA|5.1,5.6,5.5,4.5,4.8,4.6|97|5.8|DEF||100|0.26|0.24|
 Dunk|BHA|0,2.2,2.1,1.8,2.1,2.1|0|4.4|DEF|Hip injury - Unknown return date|56|0.01|0.02|2026-11-29T14:30Z
 F.Kadıoğlu|BHA|3.5,3.8,3.6,3.1,3.3,3.1|95|4.3|DEF||81|0.02|0.09|
 Ferguson|BHA|0,1.3,1.3,1.3,1.2,1.3|0|4.9|FWD|Ankle injury - Unknown return date|0|0|0|2026-07-23T12:01Z
 Georginio|BHA|1.9,2.2,2.4,2.2,2.1,2.2|71|5.1|FWD||25|0.24|0.21|
-Gomez|BHA|4.5,4.8,4.9,4.4,4.3,4.5|98|5.1|MID||100|0.21|0.17|
+Gomez|BHA|4.5,4.8,4.9,4.4,4.3,4.4|98|5.1|MID||100|0.21|0.17|
 Groß|BHA|5.1,5.5,5.6,5,4.9,5.1|96|6.4|MID||100|0.31|0.26|
 Hadjam|BHA|1.4,1.6,1.6,1.3,1.4,1.3|60|4.5|DEF||0|0.12|0.04|
 Hinshelwood|BHA|4.1,4.4,4.5,4,4,4|93|5.8|MID||31|0.83|0.07|
@@ -108,11 +108,11 @@ Yohanna|BHA|0,1.5,1.6,1.5,1.5,1.5|0|4.7|MID|Unspecified injury - Unknown return 
 Adams|BOU|3.3,3.5,3.2,3.7,3.3,3.5|98|5.0|MID||94|0.01|0.06|
 Adli|BOU|2,2.2,1.9,2.5,2,2.2|80|4.8|MID||13|0.42|0.23|
 Brooks|BOU|1.6,2,1.7,2.3,1.7,2|56|4.9|MID||6|0.32|0.14|
-Christie|BOU|1.9,2.2,1.9,2.4,2,2.2|76|5.0|MID||44|0.18|0.15|
+Christie|BOU|1.9,2.2,1.9,2.5,2,2.2|76|5.0|MID||44|0.18|0.15|
 Cook|BOU|1.5,1.7,1.6,1.9,1.6,1.8|50|4.8|MID||25|0.02|0.08|
 Dennis|BOU|0,0,0,0,0,0|0|4.0|GK|Has joined MK Dons permanently|0|0|0|2026-08-27T14:53Z
 Di Gregorio|BOU|3,3.1,2.8,3.5,3.2,3.3|7|4.5|GK||0|0|0|
-Diakité|BOU|1.2,1.7,1.3,2,1.3,1.9|42|4.9|DEF||0|0|0.02|
+Diakité|BOU|1.3,1.7,1.3,2,1.3,1.9|42|4.9|DEF||0|0|0.02|
 Enes Ünal|BOU|0,0,0,0,0,0|0|5.5|FWD|Has joined Getafe permanently|0|0|0|2026-08-14T14:14Z
 Evanilson|BOU|3.7,4,3.4,4.6,3.5,3.9|96|6.6|FWD||100|0.42|0.1|
 Forster|BOU|2.8,2.9,2.7,3.2,3.1,3.1|1|3.9|GK||0|0|0|
@@ -146,7 +146,7 @@ Fredrick|BRE|1.4,1.5,1.3,1.5,1.5,1.6|2|4.0|DEF||0|0|0|
 Furo|BRE|1.2,1.2,1,1.2,1.1,1.2|4|4.4|FWD|Foot injury - 75% chance of playing|0|0|0|2026-09-14T14:00Z
 Henry|BRE|0,1.8,1.4,1.7,1.7,1.8|0|4.3|DEF|Hip injury - Unknown return date|0|0|0|2026-10-27T16:30Z
 Hickey|BRE|0,1.5,1.2,1.5,1.5,1.6|0|4.4|DEF|Hamstring injury - Unknown return date|19|0.02|0.02|2026-11-17T11:00Z
-Janelt|BRE|3.4,3.3,2.9,3.2,3.3,3.3|98|5.0|MID||100|0.05|0.07|
+Janelt|BRE|3.4,3.3,2.9,3.2,3.2,3.3|98|5.0|MID||100|0.05|0.07|
 Jensen|BRE|2.1,2,1.6,1.9,1.9,2|86|5.4|MID||25|0.04|0.19|
 Ji-soo|BRE|1.1,1.2,1.1,1.2,1.2,1.3|8|4.4|DEF||0|0|0|
 Kayode|BRE|3.5,3.4,2.4,3.1,3.2,3.3|97|4.5|DEF||100|0.07|0.1|
@@ -158,127 +158,129 @@ Nunes|BRE|1.6,1.8,1.5,1.8,1.8,1.9|29|4.5|MID||0|0|1.8|
 O.Dango|BRE|4.2,4.2,3.1,4,3.8,4.1|94|6.4|MID||81|0.26|0.18|
 Schade|BRE|3.1,3.2,2.2,3,2.8,3.2|88|5.7|MID||63|0.34|0.07|
 Schuster|BRE|0,2.5,2,2.4,2.4,2.6|0|4.3|DEF|Ankle injury - Unknown return date|19|0.03|0.16|2026-12-11T15:00Z
-Thiago|BRE|5,5,3.7,4.7,4.5,5|97|7.9|FWD||88|0.51|0.12|
+Thiago|BRE|5.1,4.9,3.7,4.7,4.5,5|97|7.9|FWD||88|0.51|0.12|
 Valdimarsson|BRE|3.3,2.9,2.6,2.7,3.2,2.9|2|4.4|GK||0|0|0|
 Van den Berg|BRE|4.1,3.9,3.1,3.6,3.9,3.8|97|4.9|DEF||69|0.04|0.02|
 Wilson|BRE|0,1.9,1.5,1.8,1.8,2|0|5.3|FWD|Hamstring injury - Unknown return date|13|0.37|0.13|2026-11-28T16:30Z
 Yarmoliuk|BRE|2.3,2.3,1.9,2.2,2.2,2.3|80|4.6|MID||44|0.04|0.14|
-Acheampong|CHE|3.3,3.1,2.8,3.5,2.7,3.1|93|4.5|DEF||69|0.02|0.01|
-Anselmino|CHE|0,1.4,1.3,1.5,1.3,1.4|0|4.5|DEF|Thigh injury - Unknown return date|0|0|0|2026-12-01T14:30Z
+Acheampong|CHE|3.3,3.1,2.8,3.5,2.7,3|94|4.5|DEF||75|0.02|0.01|
+Anselmino|CHE|0,1.4,1.3,1.5,1.3,1.5|0|4.5|DEF|Thigh injury - Unknown return date|0|0|0|2026-12-01T14:30Z
 B.Badiashile|CHE|0,0,0,0,0,0|0|4.5|DEF|Has joined Napoli on loan for the rest of the season|0|0|0|2026-08-25T14:03Z
-Barco|CHE|2.2,2,2.1,2.2,1.9,2.1|52|5.3|MID||6|0.56|0.19|
-Caicedo|CHE|3.7,3.5,3.5,3.7,3.3,3.5|97|5.3|MID||69|0.02|0.08|
+Barco|CHE|1.9,1.8,1.8,1.9,1.6,1.9|59|5.3|MID||6|0.55|0.19|
+Caicedo|CHE|3.5,3.3,3.3,3.5,3.2,3.4|98|5.3|MID||75|0.02|0.08|
 Chalobah|CHE|0,0,0,0,0,0|0|5.5|DEF|Has joined Como permanently|0|0|0|2026-08-10T14:03Z
-Chavarria|CHE|3.3,3.1,2.7,3.6,2.6,3.1|92|4.9|DEF||56|0.01|0.08|
-Colwill|CHE|3.8,3.7,3.2,4.2,3,3.7|95|4.8|DEF|Suspended until 30 Dec|88|0.12|0.03|2026-12-21T21:00Z
+Chavarria|CHE|3.4,3.2,2.8,3.7,2.7,3.2|92|4.9|DEF||63|0.01|0.07|
+Colwill|CHE|3.7,3.5,3,4.1,2.9,3.5|93|4.8|DEF||88|0.12|0.03|
 D.Essugo|CHE|0,0,0,0,0,0|0|4.5|MID|Has joined RC Strasbourg on loan for the rest of the season|0|0|0|2026-09-02T16:20Z
-Emegha|CHE|0,2.2,2.2,2.5,2.1,2.6|0|4.9|FWD|Hamstring injury - Unknown return date|19|1.11|0|2026-12-12T18:00Z
-Estêvão|CHE|2.5,2.4,2.3,2.7,2.2,2.5|88|6.3|MID||19|0.2|0.22|
-Fofana|CHE|2.9,3.1,2.9,3.8,3,3.5|39|5.0|DEF||50|0.03|0.02|
-Gittens|CHE|1.4,1.4,1.4,1.5,1.3,1.5|1|5.8|MID|Unspecified injury - 75% chance of playing|0|0|0|2026-12-21T19:00Z
-Gusto|CHE|2.6,2.5,2.2,2.9,2.1,2.5|86|4.7|DEF||31|0.04|0.09|
+Emegha|CHE|0,1.9,1.9,2.2,1.9,2.5|0|4.9|FWD|Hamstring injury - Unknown return date|19|1.11|0|2026-12-12T18:00Z
+Estêvão|CHE|2.2,2.3,2.3,2.6,2.2,2.5|65|6.3|MID||19|0.2|0.22|
+Fofana|CHE|3,3,2.8,3.6,2.7,3.2|49|5.0|DEF||50|0.03|0.02|
+Gittens|CHE|1.4,1.4,1.4,1.6,1.4,1.6|5|5.8|MID||0|0|0|
+Gusto|CHE|3.1,2.9,2.6,3.3,2.5,2.9|88|4.7|DEF||38|0.04|0.12|
 Hato|CHE|0,2,1.9,2.4,1.9,2.4|0|4.4|DEF|Back injury - Unknown return date|38|0|0.05|2026-10-29T22:00Z
-Henderson|CHE|2.4,2.4,2.4,2.6,2.3,2.5|60|4.9|MID||44|0.06|0.09|
+Henderson|CHE|2.7,2.6,2.5,2.8,2.4,2.6|83|4.9|MID||50|0.06|0.09|
 James|CHE|0,2.2,2,2.5,2,2.5|0|5.2|DEF|Knee injury - Unknown return date|19|0.1|0.08|2026-10-10T13:30Z
-João Pedro|CHE|4.5,4.2,4.1,4.7,3.6,4.5|81|7.6|FWD||38|0.5|0.05|
+João Pedro|CHE|5.3,4.9,4.9,5.5,4.3,5.3|58|7.6|FWD|Knee injury - 75% chance of playing|44|0.67|0.05|2026-12-27T15:30Z
 Jörgensen|CHE|0,0,0,0,0,0|0|5.0|GK|Has joined RC Strasbourg on loan for the rest of the season|0|0|0|2026-08-12T14:07Z
-Lacroix|CHE|3.4,3.5,3.4,4.4,3.5,4|37|5.8|DEF||44|0.06|0.03|
-Lavia|CHE|3,2.9,2.9,3.1,2.7,3|96|5.0|MID||75|0.09|0.03|
+Lacroix|CHE|4.4,4,3.7,4.5,3.6,4|82|5.8|DEF||50|0.05|0.03|
+Lavia|CHE|2.6,2.5,2.5,2.7,2.4,2.6|92|5.0|MID||75|0.09|0.03|
 M.Sarr|CHE|0,0,0,0,0,0|0|4.5|DEF|Has joined Real Sociedad on loan for the rest of the season|0|0|0|2026-08-29T00:34Z
 Marc Guiu|CHE|0,0,0,0,0,0|0|5.0|FWD|Has joined RB Leipzig permanently|0|0|0|2026-09-01T13:24Z
-Martinez|CHE|3.8,3.5,3.2,3.9,3.2,3.4|94|4.9|GK||75|0|0|
+Martinez|CHE|3.9,3.5,3.3,3.9,3.2,3.5|94|4.9|GK||81|0|0|
 Mheuka|CHE|1.2,1.2,1.2,1.2,1.1,1.2|0|4.5|FWD||0|0|0|
-Neto|CHE|4.5,4.3,4.2,4.8,3.8,4.5|82|6.6|MID||88|0.17|0.21|
-Nicoll-Jazuli|CHE|1.2,1.2,1.2,1.3,1.2,1.3|3|4.5|MID||0|0|0|
-Palestra|CHE|2.7,2.9,2.4,3.4,2.4,2.9|61|5.2|DEF||25|0.04|0.04|
-Palmer|CHE|4.4,4.3,4,4.7,3.7,4.5|95|9.5|MID||94|0.24|0.13|
+Neto|CHE|4.5,4.2,4.1,4.7,3.8,4.5|98|6.6|MID||94|0.18|0.2|
+Nicoll-Jazuli|CHE|1.2,1.2,1.2,1.3,1.2,1.2|3|4.5|MID||0|0|0|
+Palestra|CHE|2.2,2.5,2.2,3.2,2.3,2.9|36|5.2|DEF||25|0.04|0.04|
+Palmer|CHE|4.5,4.4,4.2,4.8,3.8,4.6|97|9.5|MID||100|0.23|0.14|
 Penders|CHE|3.2,3.1,2.7,3.4,2.6,3|7|4.4|GK||19|0|0|
-Quenda|CHE|1.5,1.6,1.5,1.8,1.5,1.7|37|5.2|MID||6|0.09|0.02|
-Rogers|CHE|4.4,4.1,4,4.6,3.6,4.4|98|8.1|MID||100|0.25|0.14|
+Quenda|CHE|1.4,1.5,1.4,1.7,1.4,1.6|48|5.2|MID||6|0.09|0.02|
+Rogers|CHE|4.4,4.2,4.1,4.7,3.7,4.4|98|8.1|MID||100|0.24|0.14|
 Sánchez|CHE|0,0,0,0,0,0|0|4.9|GK|Has joined Como on loan for the rest of the season|6|0|0.01|2026-09-02T16:20Z
 Sharman-Lowe|CHE|3.4,3.1,2.9,3.5,2.9,3|0|3.9|GK||0|0|0|
-Subuloye|CHE|1.4,1.4,1.3,1.6,1.3,1.5|1|4.0|DEF||0|0|0|
-Welbeck|CHE|2.5,2.4,2.4,2.6,2.2,2.5|94|5.7|FWD||25|0.15|0.04|
-Amenda|COV|2.7,2.1,3,2.9,2.9,2.9|85|3.8|DEF||31|0|0.08|
+Subuloye|CHE|1.4,1.4,1.3,1.5,1.3,1.5|1|4.0|DEF||0|0|0|
+Watson|CHE|1.2,1.2,1.2,1.3,1.2,1.3|10|4.5|MID||0|0|0|
+Welbeck|CHE|2.3,2.2,2.1,2.3,2,2.3|90|5.7|FWD||25|0.15|0.04|
+Amenda|COV|2.6,2,2.9,2.8,2.8,2.8|89|3.8|DEF||38|0.04|0.07|
 Andrews|COV|0,0,0,0,0,0|0|4.5|MID|Has joined Oxford United on loan for the rest of the season|0|0|0|2026-08-29T00:35Z
 Awoniyi|COV|0,1.9,2.2,2.2,2.1,2.4|0|5.3|FWD|Ankle injury - Unknown return date|38|0.54|0.01|2026-11-21T16:30Z
 Bassette|COV|0,0,0,0,0,0|0|4.5|FWD|Has joined KVC Westerlo on loan for the rest of the season|0|0|0|2026-07-28T12:58Z
-Bentley|COV|3.1,2.4,3.1,3.2,3.1,3.3|7|3.9|GK||0|0|0|
+Bentley|COV|3.1,2.4,3.1,3.2,3,3.3|7|3.9|GK||0|0|0|
 Bidwell|COV|1.4,1.2,1.4,1.5,1.4,1.5|0|3.9|DEF||0|0|0|
 Borges Rodrigues|COV|0,0,0,0,0,0|0|4.5|MID|Has joined Burton Albion on loan for the rest of the season|0|0|0|2026-09-02T15:44Z
 Brau|COV|0,0,0,0,0,0|0|4.0|DEF|Has joined Academico de Viseu on loan for the rest of the season|0|0|0|2026-08-29T00:35Z
-Cherif|COV|1.6,1.5,1.7,1.6,1.5,1.7|85|5.0|FWD||25|0.12|0|
-Dasilva|COV|2.5,1.9,2.8,2.8,2.7,2.8|64|4.0|DEF||75|0.04|0.07|
+Cherif|COV|1.8,1.6,1.8,1.8,1.7,1.8|85|5.0|FWD||31|0.11|0|
+Dasilva|COV|2.2,1.7,2.4,2.4,2.3,2.4|70|4.0|DEF||75|0.04|0.07|
 Dovin|COV|0,0,0,0,0,0|0|4.0|GK|not included in squad.|0|0|0|2026-09-02T15:44Z
 Eccles|COV|0,1.3,1.4,1.4,1.4,1.5|0|4.7|MID|Ankle injury - Unknown return date|0|0|0|2026-09-10T18:30Z
-Gboho|COV|2.1,1.8,2.1,2.1,2,2.2|80|5.5|MID||31|0.14|0.06|
-Grimes|COV|2.2,2.1,2.4,2.4,2.3,2.4|64|4.7|MID||69|0.02|0.04|
-Hamer|COV|2.6,2.3,2.7,2.6,2.5,2.6|88|5.2|MID||19|0.05|0.19|
-Kesler-Hayden|COV|1.6,1.3,1.6,1.7,1.6,1.8|4|3.9|DEF||0|0|0|
+Gboho|COV|2.5,2.2,2.5,2.5,2.3,2.5|88|5.5|MID||38|0.14|0.1|
+Grimes|COV|1.7,1.9,2.2,2.3,2.2,2.3|54|4.7|MID||69|0.02|0.04|
+Hamer|COV|2.9,2.6,2.9,2.9,2.8,2.9|90|5.2|MID||25|0.04|0.2|
+Kesler-Hayden|COV|1.5,1.3,1.6,1.7,1.5,1.7|3|3.9|DEF||0|0|0|
 Kitching|COV|0,0,0,0,0,0|0|4.0|DEF|Has joined Sheffield United on loan for the rest of the season|0|0|0|2026-09-02T16:21Z
-Latibeaudiere|COV|1.6,1.3,1.7,1.9,1.7,2|15|3.9|DEF||0|0|0|
+Latibeaudiere|COV|1.5,1.3,1.7,1.8,1.7,1.9|15|3.9|DEF||0|0|0|
 Markelo|COV|0,0,0,0,0,0|0|5.0|FWD|Has joined Shabab Al-Ahli Dubai permanently|0|0|0|2026-08-17T13:53Z
-Mason-Clark|COV|1.7,1.5,1.8,1.8,1.7,1.8|54|5.2|MID||31|0.13|0.1|
-Mfuni|COV|3.4,2.8,3.8,3.6,3.6,3.6|92|4.0|DEF||56|0.08|0.05|
-Onyeka|COV|1.8,1.7,1.9,1.8,1.8,1.9|60|4.7|MID||31|0.02|0.04|
-Pinnock|COV|3.4,2.9,4,3.6,3.8,3.6|96|4.5|DEF||88|0.03|0.03|
-Rudoni|COV|4.2,3.6,4.2,4.2,3.9,4.2|61|5.0|MID|Shoulder injury - 75% chance of playing|94|0.26|0.21|2026-12-23T16:00Z
-Rushworth|COV|3.1,2.6,3.5,3.2,3.5,3.3|94|4.4|GK||100|0|0|
-Sakamoto|COV|2.8,2.5,2.8,2.8,2.6,2.8|92|4.8|MID||56|0.12|0.08|
+Mason-Clark|COV|2.1,1.8,2.1,2.1,2,2.1|62|5.2|MID||31|0.25|0.1|
+Mfuni|COV|3.3,2.6,3.7,3.5,3.5,3.5|93|4.0|DEF||63|0.07|0.1|
+Onyeka|COV|1.7,1.7,1.9,1.9,1.8,1.9|49|4.7|MID||31|0.02|0.04|
+Pinnock|COV|3.5,3,4,3.7,3.9,3.7|97|4.5|DEF||94|0.05|0.02|
+Rudoni|COV|3.8,3.6,4.1,4.1,3.8,4.2|88|5.0|MID||94|0.26|0.21|
+Rushworth|COV|3,2.5,3.4,3.1,3.4,3.1|94|4.4|GK||100|0|0|
+Sakamoto|COV|2.8,2.4,2.8,2.8,2.6,2.8|95|4.8|MID||63|0.1|0.07|
 Shepherd|COV|1.2,1.1,1.2,1.2,1.1,1.2|0|4.2|MID||0|0|0|
-Simms|COV|1.5,1.3,1.5,1.5,1.4,1.6|11|4.7|FWD||6|0.25|0.01|
-Tchaouna|COV|1.7,1.6,1.8,1.9,1.8,2|7|5.2|MID||13|0.16|0.08|
-Thomas|COV|3.8,3.1,4.2,4,4,4|96|3.9|DEF||88|0.05|0.06|
-Thomas-Asante|COV|3.5,3.2,3.6,3.5,3.3,3.6|97|5.0|FWD||56|0.41|0.01|
-Torp|COV|3.3,3.1,3.4,3.2,3.2,3.3|94|5.2|MID||44|0.09|0.13|
-van Ewijk|COV|2.7,2.1,3.1,3,3,2.9|96|3.8|DEF||94|0|0.04|
+Simms|COV|1.4,1.3,1.5,1.5,1.4,1.6|8|4.7|FWD||6|0.25|0.01|
+Tchaouna|COV|1.7,1.5,1.7,1.8,1.7,1.9|5|5.2|MID||13|0.16|0.08|
+Thomas|COV|3.6,3,4,3.8,3.8,3.8|96|3.9|DEF||94|0.05|0.06|
+Thomas-Asante|COV|3.2,2.8,3.3,3.2,2.9,3.2|94|5.0|FWD||56|0.4|0.02|
+Torp|COV|3.1,2.9,3.2,3.1,3.1,3.1|95|5.2|MID||50|0.09|0.12|
+van Ewijk|COV|2.9,2.2,3.2,3.1,3.1,3.1|97|3.8|DEF||100|0|0.04|
 Wilson|COV|3.2,2.7,3.5,3.3,3.4,3.4|0|4.3|GK||0|0|0|
 Woolfenden|COV|0,1.2,1.4,1.5,1.4,1.5|0|3.9|DEF|Knee injury - Unknown return date|0|0|0|2026-08-27T14:56Z
 Wright|COV|0,1.3,1.4,1.4,1.4,1.6|0|5.3|FWD|Lack of match fitness - Unknown return date|0|0|0|2026-08-14T22:00Z
-Yirenkyi|COV|2.1,1.9,2.1,2.1,2,2.1|75|4.6|MID||56|0.02|0.03|
+Yirenkyi|COV|0,1.6,1.9,1.9,1.8,1.9|0|4.6|MID|Suspended until 2 Jan|56|0.02|0.02|2026-12-27T16:00Z
 Ahanor|CRY|1.7,1.6,1.7,1.6,2,2|1|4.5|DEF|Hamstring injury - Expected back 6 Jan|13|0|0.01|2026-12-18T15:00Z
-Benetton|CRY|2.5,2.6,2.5,2.6,2.8,3.2|2|4.0|GK||0|0|0|
+Benamar|CRY|1.4,1.3,1.4,1.4,1.7,1.7|4|4.0|DEF||0|0|0|
+Benetton|CRY|2.5,2.6,2.4,2.6,2.8,3.2|2|4.0|GK||0|0|0|
 Benitez|CRY|2.6,2.6,2.6,2.6,3,3.2|4|4.4|GK||31|0|0|
-Canvot|CRY|2.9,2.8,3,2.8,3.5,3.5|58|4.7|DEF||69|0|0.02|
+Canvot|CRY|3,2.8,2.9,2.8,3.5,3.5|84|4.7|DEF||75|0|0.01|
 Cardines|CRY|0,0,0,0,0,0|0|4.5|DEF|Has joined Bristol City on loan for the rest of the season|0|0|0|2026-08-12T14:08Z
 Chadi Riad|CRY|0,1.7,1.8,1.7,2.1,2.3|0|4.3|DEF|Knee injury - Unknown return date|6|0|0.01|2026-08-22T18:00Z
-Chilwell|CRY|0,2.4,2.5,2.3,2.9,3|0|4.3|DEF|Calf injury - Unknown return date|19|0.08|0.03|2026-12-20T16:00Z
+Chilwell|CRY|0,1.9,2,1.9,2.5,2.5|0|4.3|DEF|Calf injury - Unknown return date|19|0.08|0.03|2026-12-20T16:00Z
 Devenny|CRY|0,0,0,0,0,0|0|5.0|MID|Has joined Stoke City permanently|0|0|0|2026-09-02T15:41Z
-Disasi|CRY|3.7,3.5,3.7,3.5,4.2,4.2|93|4.4|DEF||63|0.08|0.02|
+Disasi|CRY|3.6,3.4,3.5,3.3,4.1,4.1|94|4.4|DEF||69|0.08|0.02|
 Doucouré|CRY|1.4,1.3,1.4,1.3,1.5,1.5|3|4.7|MID|Unspecified injury - 75% chance of playing|0|0|0|2026-12-18T16:00Z
 Drakes-Thomas|CRY|1.2,1.1,1.1,1.1,1.2,1.1|0|4.3|MID||0|0|0|
 Esse|CRY|0,0,0,0,0,0|0|5.0|MID|Has joined Millwall on loan for the rest of the season|0|0|0|2026-09-02T15:41Z
-Gozo|CRY|1.5,1.5,1.6,1.5,1.7,1.8|14|4.8|MID||0|1.1|0.08|
-Guessand|CRY|2.2,2,2.2,2,2.3,2.3|40|5.3|MID||6|0.08|0.16|
-Henderson|CRY|3.1,3,3.1,3.1,3.5,3.7|94|4.9|GK||69|0|0|
-Hughes|CRY|1.4,1.4,1.5,1.4,1.6,1.6|29|4.2|MID||0|0|0.08|
+Gozo|CRY|1.6,1.6,1.6,1.5,1.7,1.8|29|4.8|MID||0|1.02|0.07|
+Guessand|CRY|2.2,2,2.1,1.8,2.1,2.1|51|5.3|MID||6|0.08|0.15|
+Henderson|CRY|3,3,2.9,3,3.4,3.7|94|4.9|GK||75|0|0|
+Hughes|CRY|1.3,1.3,1.4,1.4,1.6,1.6|26|4.2|MID||0|0|0.08|
 J.Rak-Sakyi|CRY|0,0,0,0,0,0|0|4.9|MID|has joined  Kasimpasa on loan for the rest of the seaon.|0|0|0|2026-09-10T09:12Z
-Kamada|CRY|3.6,3.4,3.5,3.3,3.6,3.7|85|5.0|MID||100|0.1|0.06|
-Khalaili|CRY|2,1.8,1.9,1.7,2.1,2|71|4.9|DEF||56|0.13|0.1|
-Lerma|CRY|2.8,2.7,2.7,2.6,2.8,2.9|90|4.8|MID||31|0.18|0.03|
+Kamada|CRY|3.8,3.6,3.6,3.4,3.7,3.8|98|5.0|MID||100|0.09|0.07|
+Khalaili|CRY|2.5,2.2,2.4,2.1,2.7,2.6|86|4.9|DEF||63|0.12|0.09|
+Lerma|CRY|2.5,2.4,2.4,2.3,2.5,2.6|86|4.8|MID||31|0.18|0.03|
 M.França|CRY|0,0,0,0,0,0|0|4.9|MID|Has joined Alverca on loan for the rest of the season|0|0|0|2026-09-11T14:42Z
-Mateta|CRY|0,4.4,4.6,3.9,4.6,4.7|0|6.3|FWD|Hamstring injury - Unknown return date|44|0.91|0.01|2026-12-20T16:00Z
-Matthews|CRY|2.6,2.5,2.6,2.5,3,3.1|2|3.9|GK||0|0|0|
-McNeil|CRY|2.4,2.2,2.3,2.1,2.4,2.4|86|5.2|MID||38|0.11|0.09|
-Mingueza|CRY|2.8,2.6,2.8,2.6,3.3,3.3|84|4.2|DEF||38|0.01|0.03|
-Mitchell|CRY|2.4,2.3,2.7,2.5,3.5,3.5|26|4.2|DEF|Knee injury - 50% chance of playing|81|0.06|0.09|2026-12-03T17:00Z
-Nketiah|CRY|2.2,2.1,2.1,1.8,2.1,2.2|55|5.2|FWD||19|0.61|0.18|
-Osorio|CRY|3.6,3.2,3.4,3,3.4,3.6|76|5.4|MID||19|0.28|0.36|
-Richards|CRY|3.5,3.4,3.5,3.4,4.1,4.1|97|4.8|DEF||100|0.02|0.01|
-Sarr|CRY|0,2.3,2.4,2.1,2.6,2.6|0|6.1|MID|Groin injury - Unknown return date|0|0|0.06|2026-10-27T10:30Z
+Mateta|CRY|0,3.5,3.7,3.2,4,4.2|0|6.3|FWD|Hamstring injury - Unknown return date|44|0.91|0.01|2026-12-20T16:00Z
+Matthews|CRY|2.6,2.5,2.6,2.5,3,3.1|1|3.9|GK||0|0|0|
+McNeil|CRY|2.1,2.2,2.3,2.2,2.4,2.5|69|5.2|MID||38|0.11|0.09|
+Mingueza|CRY|2.5,2.4,2.6,2.4,3.2,3.2|59|4.2|DEF||38|0.01|0.03|
+Mitchell|CRY|3.1,2.7,3,2.6,3.5,3.5|94|4.2|DEF||88|0.06|0.08|
+Nketiah|CRY|2.6,2.4,2.4,2.1,2.4,2.5|80|5.2|FWD||25|0.54|0.15|
+Osorio|CRY|3.5,3.2,3.3,2.9,3.4,3.5|87|5.4|MID||25|0.23|0.29|
+Richards|CRY|3.4,3.3,3.3,3.2,3.9,4|97|4.8|DEF||100|0.02|0.01|
+Sarr|CRY|0,2.2,2.4,2.1,2.5,2.6|0|6.1|MID|Groin injury - Unknown return date|0|0|0.06|2026-10-27T10:30Z
 Sosa|CRY|0,0,0,0,0,0|0|4.5|DEF|Has joined FC Cologne on loan for the rest of the season|0|0|0|2026-09-02T16:03Z
-Strand Larsen|CRY|2.4,2.4,2.6,2.3,2.7,2.9|30|5.9|FWD|Ankle injury - 75% chance of playing|50|0.33|0.07|2026-12-23T17:30Z
-Timber|CRY|1.9,1.8,2.1,2.1,2.5,2.5|7|4.9|MID|Ankle injury - Expected back 2 Jan|44|0.07|0.06|2026-12-18T15:00Z
-Tomiyasu|CRY|1.7,1.5,1.7,1.6,2,2|6|4.3|DEF||13|0|0.01|
+Strand Larsen|CRY|2.6,2.4,2.5,2.2,2.5,2.6|64|5.9|FWD||50|0.32|0.07|
+Timber|CRY|1.9,1.8,2.1,2.1,2.5,2.5|6|4.9|MID|Ankle injury - Expected back 2 Jan|44|0.07|0.06|2026-12-18T15:00Z
+Tomiyasu|CRY|1.6,1.5,1.6,1.5,1.9,1.9|4|4.3|DEF||13|0|0.01|
 Uche|CRY|0,0,0,0,0,0|0|5.0|FWD|has returned to Getafe CF|0|0|0|2026-07-23T12:18Z
-Wharton|CRY|3.5,3.3,3.3,3.1,3.4,3.5|98|5.2|MID||100|0.04|0.11|
-Yeremy|CRY|4.4,4,4.2,3.7,4.3,4.4|97|5.5|MID||88|0.2|0.21|
+Wharton|CRY|3.4,3.2,3.3,3.1,3.4,3.5|98|5.2|MID||100|0.03|0.1|
+Yeremy|CRY|4.5,4.1,4.3,3.7,4.4,4.5|97|5.5|MID||94|0.19|0.2|
 Alcaraz|EVE|1.3,1.3,1.5,1.5,1.5,1.3|56|4.7|MID||0|0.62|0.1|
 Armstrong|EVE|2.4,2.3,2.6,2.6,2.6,2.3|91|5.0|MID||75|0.11|0.07|
 Aznou|EVE|0,0,0,0,0,0|0|4.0|DEF|Has joined Malaga on loan for the rest of the season|0|0|0|2026-09-01T13:23Z
 Barry|EVE|4.5,4.1,5,5,4.9,4.1|98|5.7|FWD||100|0.63|0.03|
 Beto|EVE|0,0,0,0,0,0|0|5.4|FWD|Has joined Fiorentina permanently|0|0.26|0|2026-09-02T16:05Z
-Branthwaite|EVE|3.8,3.9,4.4,4.5,4.5,3.7|96|5.5|DEF||100|0.09|0.02|
+Branthwaite|EVE|3.8,3.9,4.4,4.5,4.5,3.6|96|5.5|DEF||100|0.09|0.02|
 Dewsbury-Hall|EVE|3.9,3.7,4.4,4.4,4.3,3.7|98|6.7|MID||100|0.2|0.16|
 Dibling|EVE|2.2,2.1,2.4,2.4,2.3,2.1|74|5.3|MID||38|0.15|0.16|
 G. Pickford|EVE|2.3,2.8,2.7,3.2,2.8,2.6|0|4.0|GK||0|0|0|
@@ -295,10 +297,10 @@ Mykolenko|EVE|2.8,3,3.4,3.5,3.5,2.7|97|4.5|DEF||100|0.02|0.07|
 Nørgaard|EVE|0,1.4,1.6,1.6,1.6,1.4|0|4.8|MID|Achilles injury - Unknown return date|0|0|0|2026-12-01T14:30Z
 O'Brien|EVE|2.4,2.4,2.8,2.8,2.9,2.2|70|4.8|DEF||31|0.09|0.02|
 Patterson|EVE|0,0,0,0,0,0|0|4.5|DEF|Has joined Torino permanently|0|0|0|2026-09-02T16:05Z
-Pickford|EVE|2.8,3.1,3.2,3.6,3.4,2.9|94|5.5|GK||100|0|0.01|
+Pickford|EVE|2.8,3.1,3.3,3.6,3.4,2.9|94|5.5|GK||100|0|0.01|
 Röhl|EVE|2.3,2.2,2.4,2.5,2.4,2.2|90|4.9|MID||81|0.01|0.04|
 Tarkowski|EVE|3.3,3.5,3.9,4,4,3.2|95|6.1|DEF||88|0.02|0.02|
-Travers|EVE|2.5,2.7,2.9,3,3,2.4|4|5.0|GK||0|0|0|
+Travers|EVE|2.5,2.6,2.9,3,3,2.4|4|5.0|GK||0|0|0|
 Affengruber|FUL|3.1,3.6,3.8,3.1,3.6,3.3|94|4.3|DEF||88|0.05|0.03|
 Andersen|FUL|2.1,2.5,3,2.4,2.9,2.6|44|5.0|DEF||13|0.02|0.04|
 Ángel|FUL|1.4,1.5,1.6,1.5,1.6,1.4|52|5.0|MID||6|0|0.03|
@@ -322,14 +324,14 @@ Lecomte|FUL|0,0,0,0,0,0|0|3.9|GK|Achilles injury - Unknown return date|0|0|0|202
 Leno|FUL|2.7,3.4,3.3,2.9,3.1,3.1|95|4.5|GK||100|0|0|
 McNally|FUL|0,0,0,0,0,0|0|4.0|GK|Has joined York City on loan for the rest of the season|0|0|0|2026-09-01T13:25Z
 Muniz|FUL|2.9,3,3.3,3.2,3.4,3|97|5.3|FWD||44|0.38|0.05|
-Palacios|FUL|1.8,2,2.1,2,2.1,1.9|72|5.2|MID||31|0.25|0.06|
+Palacios|FUL|1.8,2,2.1,2,2.2,1.9|72|5.2|MID||31|0.25|0.06|
 Reed|FUL|1.4,1.5,1.6,1.5,1.6,1.5|23|4.2|MID||6|0|0.04|
 Robinson|FUL|2.7,3,3.3,2.6,3.1,2.7|90|4.3|DEF||81|0.04|0.07|
 Sessegnon|FUL|0,1.8,2,1.7,2.1,1.9|0|4.3|DEF|Thigh injury - Unknown return date|31|0.1|0.12|2026-12-06T14:30Z
 Smith Rowe|FUL|1.5,1.7,1.9,1.9,2.1,1.9|21|5.2|MID||0|0.13|0.04|
 Tete|FUL|2.6,2.9,3.2,2.5,3,2.6|93|4.4|DEF||44|0.05|0.06|
 Zepa|FUL|1.5,1.6,1.7,1.6,1.7,1.5|70|4.4|MID||6|0.09|0.22|
-Ajayi|HUL|3.4,3.6,3.3,2.6,3.7,3.1|97|4.2|DEF||100|0.07|0.01|
+Ajayi|HUL|3.4,3.5,3.3,2.6,3.7,3.1|97|4.2|DEF||100|0.07|0.01|
 Akintola|HUL|0,0,0,0,0,0|0|5.0|MID|Has joined Omonoia FC permanently|0|0|0|2026-09-11T14:42Z
 Ansah|HUL|2.1,1.9,1.9,1.8,2.1,2.1|89|4.9|FWD||6|0.16|0.01|
 Belloumi|HUL|3.7,3.4,3.3,3,3.7,3.7|94|5.0|MID||81|0.26|0.14|
@@ -337,7 +339,7 @@ Burstow|HUL|0,0,0,0,0,0|0|4.5|FWD|Has joined Sheffield Wednesday on loan for the
 Butland|HUL|3.4,3.4,3.2,2.8,3.5,3.1|5|4.4|GK||0|0|0|
 Cartwright|HUL|0,0,0,0,0,0|0|4.0|GK|Has joined Grimsby Town on loan for the rest of the season|0|0|0|2026-07-29T13:00Z
 Cho|HUL|1.9,1.7,1.7,1.6,1.9,1.9|76|5.0|MID||19|0.29|0.24|
-Coyle|HUL|2.1,2.1,2.1,1.8,2.5,2.2|19|4.0|DEF|Concussion - Expected back 29 Dec|88|0.03|0.01|2026-12-23T12:00Z
+Coyle|HUL|2.1,2.1,2.1,1.8,2.5,2.2|15|4.0|DEF|Concussion - Expected back 29 Dec|88|0.03|0.01|2026-12-23T12:00Z
 Crooks|HUL|2.5,2.4,2.4,2.2,2.6,2.4|96|4.3|MID||69|0.03|0.03|
 Destan|HUL|0,0,0,0,0,0|0|4.5|FWD|Has joined Konyaspor permanently|0|0|0|2026-08-17T13:50Z
 Dowell|HUL|1.2,1.1,1.1,1.1,1.2,1.2|0|4.2|MID||0|0|0|
@@ -358,38 +360,38 @@ Matazo|HUL|0,1.1,1.1,1.1,1.2,1.2|0|4.5|MID|Knee injury - Unknown return date|0|0
 McBurnie|HUL|0,2.3,2.4,2.4,3,3.2|0|5.5|FWD|Thigh injury - Unknown return date|88|0.39|0.03|2026-12-14T21:30Z
 McCarthy|HUL|1.4,1.4,1.4,1.3,1.5,1.5|0|4.0|DEF||0|0|0|
 McNair|HUL|1.5,1.4,1.3,1.3,1.4,1.5|46|3.9|DEF||0|0|0.08|
-Mendy|HUL|3.3,3.4,3.2,2.5,3.6,3|56|4.1|DEF|Thigh injury - 75% chance of playing|88|0.06|0|2026-12-26T19:00Z
+Mendy|HUL|3.3,3.4,3.2,2.6,3.6,3|56|4.1|DEF|Thigh injury - 75% chance of playing|88|0.06|0|2026-12-26T19:00Z
 Millar|HUL|0,0,0,0,0,0|0|5.0|MID|Has joined Birmingham on loan for the rest of the season|0|1.04|0|2026-09-02T15:36Z
 Morita|HUL|0,1.3,1.3,1.2,1.4,1.4|0|4.9|MID|Groin injury - Unknown return date|6|0|0.01|2026-11-05T18:30Z
 Mouzakitis|HUL|1.5,1.4,1.4,1.4,1.6,1.6|30|5.0|MID||0|0|0.04|
 Norton-Cuffy|HUL|0,2.3,2.1,1.6,2.4,1.9|0|3.9|DEF|Suspended until 2 Jan|31|0.02|0.01|2026-12-26T18:30Z
 Ömür|HUL|1.4,1.3,1.3,1.3,1.5,1.5|0|4.8|MID||0|0|0|
-Phillips|HUL|2.9,3.3,3.1,2.4,3.4,2.7|3|3.9|GK||0|0|0|
+Phillips|HUL|2.9,3.3,3.1,2.4,3.3,2.7|3|3.9|GK||0|0|0|
 Slater|HUL|3.1,3,2.9,2.7,3.2,3|98|4.5|MID||100|0.04|0.08|
 Stroud|HUL|0,1.8,1.7,1.7,2,2|0|4.8|MID|Calf injury - Unknown return date|63|0.02|0.04|2026-12-03T16:30Z
 Targett|HUL|0,1.3,1.2,1.3,1.3,1.4|0|3.8|DEF|Ankle injury - Unknown return date|0|0|0|2026-09-17T14:00Z
 Thomas|HUL|3.1,3,2.9,2.7,3.2,3.1|90|5.5|MID||56|0.1|0.14|
-Tzolakis|HUL|3.8,4.5,4.3,3,4.6,3.5|94|4.7|GK||100|0|0|
+Tzolakis|HUL|3.8,4.4,4.3,3,4.6,3.5|94|4.7|GK||100|0|0|
 Vaz|HUL|1.3,1.2,1.2,1.2,1.3,1.4|6|5.0|FWD||0|0|0.02|
 Zambrano|HUL|1.2,1.1,1.1,1.1,1.2,1.2|0|4.4|MID||0|0|0|
 Akpom|IPS|1.6,1.3,1.8,1.4,1.7,1.5|58|4.9|FWD||0|0.72|0|
 Al-Hamadi|IPS|0,0,0,0,0,0|0|5.0|FWD|Has joined Sheffield Wednesday on loan for the rest of the season|0|0|0|2026-08-27T14:54Z
 Burns|IPS|0,0,0,0,0,0|0|5.0|MID|Has joined Leicester City permanently|0|0|0|2026-08-10T14:02Z
-Button|IPS|2.5,2.6,3.2,2.9,3.2,2.9|0|3.9|GK||0|0|0|
+Button|IPS|2.4,2.5,3.2,2.9,3.2,2.9|0|3.9|GK||0|0|0|
 Clarke|IPS|2.4,2.1,2.7,2.3,2.6,2.3|91|5.2|MID||25|0.2|0.14|
-Davis|IPS|3.3,2.3,4.3,2.7,4.2,2.8|95|3.9|DEF||100|0.16|0.06|
-Diop|IPS|3.2,2.6,4.2,3,4.1,3|95|3.8|DEF||100|0.04|0.01|
+Davis|IPS|3.2,2.3,4.3,2.7,4.2,2.8|95|3.9|DEF||100|0.16|0.06|
+Diop|IPS|3.1,2.6,4.2,2.9,4.1,3|95|3.8|DEF||100|0.04|0.01|
 Emersonn|IPS|2.3,2,2.9,2.5,3,2.7|32|5.3|FWD|Unspecified injury - 75% chance of playing|88|0.34|0.03|2026-12-26T20:30Z
 Enciso|IPS|3.2,2.5,3.6,2.8,3.5,2.9|92|5.5|MID||100|0.2|0.21|
 Fatawu|IPS|3,2.5,3.4,2.7,3.3,2.8|93|5.3|MID||75|0.11|0.18|
-Flemming|IPS|2.4,1.9,2.6,2.1,2.5,2.2|95|5.4|FWD||19|0.4|0.01|
+Flemming|IPS|2.3,1.9,2.6,2.1,2.5,2.2|95|5.4|FWD||19|0.4|0.01|
 Florentino|IPS|2.9,2.6,3.1,2.8,3.1,2.8|95|4.8|MID||56|0.08|0.03|
 Furlong|IPS|0,1.2,1.9,1.3,1.9,1.4|0|3.9|DEF|Knee injury - Unknown return date|6|0|0|2026-12-04T14:30Z
 Greaves|IPS|2.2,1.6,3.1,1.9,3,2|72|3.8|DEF||50|0.01|0.01|
 Hirst|IPS|0,0,0,0,0,0|0|5.0|FWD|Has joined Stoke City permanently|0|0|0|2026-08-21T13:06Z
 Humphreys|IPS|0,0,0,0,0,0|0|4.5|MID|Has joined Huddersfield Town on loan for the rest of the season|0|0|0|2026-09-02T16:04Z
 Johnson|IPS|0,0,0,0,0,0|0|4.0|DEF|Has joined Stoke City on loan for the rest of the season|0|0|0|2026-09-04T12:36Z
-Kipré|IPS|1.4,1.2,2,1.4,2.1,1.5|27|3.8|DEF||0|0.08|0|
+Kipré|IPS|1.4,1.2,2,1.4,2.1,1.4|27|3.8|DEF||0|0.08|0|
 Lukić|IPS|2.7,2.4,3,2.6,2.9,2.6|87|4.9|MID||75|0|0.05|
 Maeda|IPS|2.3,1.9,2.6,2,2.5,2.1|69|5.1|MID||50|0.24|0.01|
 Matusiwa|IPS|2.1,1.9,2.4,2,2.3,2|86|4.9|MID||13|0.01|0.02|
@@ -399,8 +401,8 @@ Núñez|IPS|1.8,1.6,2.2,1.8,2.2,1.9|34|4.7|MID||13|0.02|0.05|
 O'Shea|IPS|3,2.4,4,2.8,3.9,2.8|97|3.9|DEF||100|0.03|0.03|
 Ogbene|IPS|0,0,0,0,0,0|0|4.9|MID|Has joined Lincoln City on loan until January|0|0|0|2026-09-02T16:04Z
 Ouattara|IPS|2.8,2.1,3.9,2.5,3.8,2.6|93|4.0|DEF||81|0.03|0.04|
-Palacios|IPS|0,2,2.3,2.2,2.4,2.5|0|4.9|MID|Hamstring injury - Unknown return date|63|0|0.05|2026-12-04T14:30Z
-Palmer|IPS|2.4,2.5,3.2,2.9,3.1,2.9|0|3.8|GK||0|0|0|
+Palacios|IPS|0,2,2.3,2.2,2.5,2.5|0|4.9|MID|Hamstring injury - Unknown return date|63|0|0.05|2026-12-04T14:30Z
+Palmer|IPS|2.4,2.5,3.2,2.8,3.1,2.9|0|3.8|GK||0|0|0|
 Philogene|IPS|1.8,1.6,2.1,1.8,2.1,1.9|50|5.3|MID||31|0.06|0.03|
 Scherpen|IPS|3.1,2.6,4,3,3.9,3|7|4.3|GK||25|0|0|
 Szmodics|IPS|0,0,0,0,0,0|0|5.0|MID|Has joined Derby County on loan for the rest of the season|0|0|0|2026-08-17T13:51Z
@@ -415,7 +417,7 @@ Bard|LEE|2.4,2.5,2,2.2,2.2,2.4|78|4.5|DEF||13|0|0.13|
 Bijol|LEE|2,2.4,2.2,2.5,2.6,2.8|28|4.9|DEF||19|0.05|0|
 Bogle|LEE|4.1,4.8,3.7,3.7,4.1,4.1|97|4.9|DEF||100|0.19|0.1|
 Bornauw|LEE|0,0,0,0,0,0|0|4.5|DEF|Has joined Hamburg SV on loan for the rest of the season|0|0|0|2026-08-19T13:56Z
-Cairns|LEE|3.3,3.2,2.6,3.1,2.8,3.3|0|3.9|GK||0|0|0|
+Cairns|LEE|3.2,3.2,2.6,3.1,2.7,3.3|0|3.9|GK||0|0|0|
 Calvert-Lewin|LEE|5.2,5.1,4.7,4.9,5.1,5.2|98|6.5|FWD||100|0.62|0.05|
 Cresswell|LEE|1.2,1.2,1.1,1.2,1.2,1.2|4|4.4|MID||0|0|0|
 Elvedi|LEE|3.9,4.5,3.5,3.6,3.8,3.9|93|4.5|DEF||88|0.05|0.07|
@@ -439,8 +441,8 @@ Stach|LEE|2.4,2.4,2.3,2.5,2.6,2.8|21|5.9|MID|Knock - 50% chance of playing|44|0.
 Tanaka|LEE|3.4,3.4,3.1,3.3,3.3,3.4|97|4.9|MID||94|0.16|0.03|
 Trafford|LEE|4.2,4.3,3.5,4,3.7,4.2|94|5.2|GK||100|0|0|
 Wilson|LEE|3.4,3.4,3,3.1,3.2,3.4|94|6.1|MID||38|0.13|0.19|
-Zetterer|LEE|3.2,2.9,2.3,3,2.5,3.2|7|4.0|GK||0|0|0|
-A.Becker|LIV|3.6,4.3,4.1,3.6,3.3,3.9|94|5.5|GK||100|0|0|
+Zetterer|LEE|3.2,2.9,2.3,3,2.4,3.2|7|4.0|GK||0|0|0|
+A.Becker|LIV|3.6,4.3,4.1,3.6,3.4,3.9|94|5.5|GK||100|0|0|
 Araujo|LIV|3.5,4.8,4,4.1,3.3,4.3|92|5.5|DEF||81|0.11|0.04|
 Bajcetic|LIV|0,0,0,0,0,0|0|5.0|MID|Has joined Celta Vigo permanently|0|0|0|2026-07-23T12:01Z
 Barcola|LIV|3.1,4.3,3.7,4.3,3.9,4.3|48|8.0|MID|Unspecified injury - 75% chance of playing|69|0.29|0.19|2026-12-26T17:30Z
@@ -448,7 +450,7 @@ Bradley|LIV|0,1.8,1.6,1.7,1.6,2.3|0|4.9|DEF|Knee injury - Unknown return date|0|
 C.Jones|LIV|0,0,0,0,0,0|0|5.5|MID|Has joined Internazionale permanently|0|0|0|2026-08-16T18:30Z
 Chambers|LIV|1.3,1.8,1.6,1.8,1.6,2.1|11|4.0|DEF||0|0|0|
 Chiesa|LIV|1.3,1.6,1.4,1.5,1.4,1.5|30|5.3|MID||0|0|0.27|
-Danns|LIV|1.1,1.2,1.1,1.2,1.2,1.2|0|4.5|FWD||0|0|0|
+Danns|LIV|1.1,1.2,1.1,1.2,1.1,1.2|0|4.5|FWD||0|0|0|
 Davies|LIV|2.9,3.2,3.3,2.7,2.7,2.9|0|3.9|GK||0|0|0|
 Ekitiké|LIV|0,2.1,1.8,2.1,2.2,2.6|0|7.4|FWD|Achilles injury - Unknown return date|0|0|0|2026-07-23T12:01Z
 Elliott|LIV|0,0,0,0,0,0|0|5.4|MID|Has joined Valencia on loan for the rest of the season|0|0|0|2026-09-02T16:05Z
@@ -457,12 +459,12 @@ Frimpong|LIV|2.2,3,2.6,2.5,2.1,2.7|86|5.1|DEF||25|0.03|0.23|
 Gakpo|LIV|3.7,4.8,4.1,4.6,4.2,4.6|35|7.0|MID|Unspecified injury - 75% chance of playing|56|0.23|0.29|2026-12-26T17:30Z
 Gomez|LIV|2,2.6,2.2,2.3,1.9,2.4|85|4.9|DEF||13|0.07|0.04|
 Gravenberch|LIV|0,2.1,1.9,2.1,2,2.3|0|5.8|MID|Foot injury - Unknown return date|25|0.04|0.04|2026-11-03T17:00Z
-Isak|LIV|4.9,6.1,4.9,5.6,5.2,5.5|98|9.1|FWD||100|0.67|0.05|
+Isak|LIV|4.9,6,4.9,5.6,5.2,5.5|98|9.1|FWD||100|0.67|0.05|
 Jacquet|LIV|3.7,4.8,4.2,4.2,3.4,4.4|94|5.3|DEF||100|0.07|0.02|
 Jaros|LIV|0,0,0,0,0,0|0|4.0|GK|Knee injury - Unknown return date|0|0|0|2026-07-29T18:00Z
 Kerkez|LIV|0,4,3.4,3.3,2.6,3.6|0|5.2|DEF|Suspended until 2 Jan|94|0.02|0.04|2026-12-26T19:30Z
 Koumas|LIV|1.3,1.6,1.4,1.5,1.4,1.5|72|4.8|MID||6|0.44|0.02|
-Leoni|LIV|1.6,2.1,1.9,2.1,1.8,2.4|6|3.9|DEF||0|0|0|
+Leoni|LIV|1.6,2.1,1.9,2.1,1.9,2.4|6|3.9|DEF||0|0|0|
 Lucky|LIV|1.3,1.6,1.4,1.5,1.3,1.6|0|3.9|DEF||0|0|0|
 Mac Allister|LIV|3.8,4.4,3.9,4.1,3.8,4.1|97|5.4|MID||81|0.17|0.14|
 Mamardashvili|LIV|3.3,4.3,3.7,3.7,3.1,3.9|7|4.8|GK||0|0|0|
@@ -483,19 +485,19 @@ Aït-Nouri|MCI|1.6,1.7,1.5,1.8,1.6,1.7|1|5.1|DEF||0|0|0|
 Allan|MCI|1.5,1.7,1.6,1.8,1.7,1.6|27|6.0|MID||0|0.04|0.09|
 Alleyne|MCI|0,0,0,0,0,0|0|5.0|DEF|Has joined Burnley on loan for the rest of the season|0|0|0|2026-08-18T14:11Z
 Anderson|MCI|4,4.1,3.8,4.1,3.8,3.6|98|6.2|MID||100|0.04|0.18|
-Bettinelli|MCI|3,3.1,2.7,2.9,2.6,2.6|1|4.4|GK||0|0|0|
+Bettinelli|MCI|3,3.1,2.7,3,2.6,2.6|1|4.4|GK||0|0|0|
 Bouaddi|MCI|2.6,2.7,2.4,2.7,2.4,2.4|89|5.5|MID||44|0.04|0.06|
 Braithwaite|MCI|1.5,1.7,1.4,1.6,1.4,1.5|0|3.9|DEF||0|0|0|
 Cherki|MCI|3,3.3,2.8,3.4,2.8,2.7|76|7.4|MID||50|0.33|0.27|
 Doku|MCI|3.7,4,3.5,4.1,3.5,3.4|97|7.4|MID||63|0.11|0.29|
-Donnarumma|MCI|3.7,3.8,3.4,3.6,3.3,3.2|94|5.3|GK||100|0|0|
+Donnarumma|MCI|3.7,3.8,3.4,3.7,3.3,3.2|94|5.3|GK||100|0|0|
 Echeverri|MCI|0,0,0,0,0,0|0|4.9|MID|Has joined Benfica on loan for the rest of the season|0|0|0|2026-09-03T15:41Z
-Enzo|MCI|3.7,4.1,3.4,4.1,3.5,3.4|97|6.8|MID||81|0.22|0.19|
+Enzo|MCI|3.7,4.1,3.4,4.1,3.5,3.3|97|6.8|MID||81|0.22|0.19|
 Foden|MCI|2.3,2.8,2.4,3,2.5,2.4|54|6.7|MID||31|0.46|0.33|
 Guéhi|MCI|3.8,4.2,3.4,4,3.3,3.4|95|5.8|DEF||100|0.06|0.06|
 Gvardiol|MCI|4.2,4.7,3.8,4.6,3.7,3.7|93|5.5|DEF||81|0.1|0.16|
-Haaland|MCI|6,6.6,5.5,6.8,5.7,5.4|98|15.9|FWD||100|0.8|0.08|
-Khusanov|MCI|3.9,4.1,3.5,3.9,3.4,3.4|92|5.3|DEF||75|0.01|0.03|
+Haaland|MCI|6,6.6,5.5,6.8,5.7,5.3|98|15.9|FWD||100|0.8|0.08|
+Khusanov|MCI|3.9,4.1,3.5,4,3.4,3.4|92|5.3|DEF||75|0.01|0.03|
 Kovačić|MCI|0,1.6,1.5,1.6,1.5,1.5|0|5.3|MID|Unspecified injury - Unknown return date|13|0.12|0.14|2026-12-05T21:30Z
 Lewis|MCI|1.7,2,1.8,2.1,1.8,1.9|14|4.2|DEF||6|0.15|0.03|
 Matheus N.|MCI|2.7,3.4,2.9,3.5,2.9,3|62|5.9|DEF||50|0.02|0.08|
@@ -507,60 +509,60 @@ O'Reilly|MCI|3.4,4,3.1,4,3.1,3.2|76|6.1|DEF||38|0.36|0.12|
 Phillips|MCI|0,0,0,0,0,0|0|5.0|MID|Has joined Sheffield United on loan for the rest of the season|0|0|0|2026-08-18T14:11Z
 Reijnders|MCI|0,0,0,0,0,0|0|6.0|MID|Has joined Al Qadsiah permanently|0|0|0|2026-08-20T14:02Z
 Rodrigo|MCI|0,0,0,0,0,0|0|6.5|MID|Has joined Barcelona permanently|0|0|0|2026-07-23T12:01Z
-Rúben|MCI|3.7,3.9,3.3,3.8,3.2,3.2|93|5.4|DEF||94|0.06|0.08|
+Rúben|MCI|3.7,3.9,3.3,3.8,3.1,3.2|93|5.4|DEF||94|0.06|0.08|
 Rulli|MCI|3.5,3.5,3.2,3.3,3.1,2.9|6|4.9|GK||0|0|0|
 Samba|MCI|1.1,1.2,1.1,1.2,1.1,1.1|1|4.4|MID||0|0|0|
 Semenyo|MCI|3.1,3.4,2.9,3.5,2.9,2.8|93|8.1|MID||56|0.16|0.19|
 Vitor Reis|MCI|1.6,1.9,1.7,2,1.7,1.9|15|4.4|DEF||0|0|0|
-Amad|MUN|3.3,2.8,3.1,3,3,3.1|57|5.6|MID||44|0.3|0.1|
-Amass|MUN|1.5,1.2,1.4,1.3,1.4,1.3|2|3.9|DEF||0|0|0|
-Andrey Santos|MUN|2.7,2.4,2.5,2.4,2.4,2.4|78|4.6|MID||44|0.04|0.06|
-Armer|MUN|1.6,1.3,1.6,1.5,1.6,1.5|7|4.0|DEF||0|0|0|
-B.Fernandes|MUN|6.8,5.4,6.1,5.6,5.9,5.9|97|11.7|MID||94|0.42|0.29|
+Amad|MUN|2.6,2.5,3,2.9,3,3.1|48|5.6|MID||44|0.3|0.1|
+Amass|MUN|1.5,1.2,1.4,1.3,1.3,1.3|2|3.9|DEF||0|0|0|
+Andrey Santos|MUN|2.3,2,2.2,2.1,2.1,2.1|82|4.6|MID||44|0.04|0.06|
+Armer|MUN|1.5,1.3,1.5,1.4,1.5,1.4|4|4.0|DEF||0|0|0|
+B.Fernandes|MUN|6.6,5.3,6,5.5,5.7,5.7|98|11.7|MID||100|0.41|0.29|
 Baleba|MUN|0,0,0,0,1.8,1.9|0|4.8|MID|Hamstring injury - Expected back 1 Feb|19|0.05|0.02|2026-11-03T22:00Z
 Bayindir|MUN|0,0,0,0,0,0|0|4.5|GK|Has joined Celta Vigo on loan for the rest of the season|0|0|0|2026-08-10T14:02Z
 Bendito Mantato|MUN|1.2,1.1,1.1,1.1,1.1,1.1|0|4.3|MID||0|0|0|
 Collyer|MUN|0,0,0,0,0,0|0|5.0|MID|Has joined West Brom permanently|0|0|0|2026-09-01T13:16Z
-Cunha|MUN|3.5,2.8,3.1,2.9,3,3|75|7.7|MID||63|0.25|0.16|
-Dalot|MUN|4.2,3.1,3.7,3.3,3.2,3|95|4.6|DEF||81|0.05|0.1|
-Darlow|MUN|4,3.1,3.6,3.3,3,3|6|4.4|GK||0|0|0|
-De Ligt|MUN|3.2,2.4,3,2.8,2.8,2.8|4|4.9|DEF|Unspecified injury - 25% chance of playing|13|0.06|0.04|2026-12-13T19:00Z
-Dorgu|MUN|2.9,2.3,2.6,2.3,2.4,2.4|86|5.7|MID||31|0.36|0.1|
-Fletcher|MUN|1.2,1.1,1.1,1.1,1.1,1.1|2|4.3|MID||0|0|0|
+Cunha|MUN|2.9,2.5,3,2.8,3,3|31|7.7|MID|Unspecified injury - 75% chance of playing|63|0.25|0.16|2026-12-27T16:30Z
+Dalot|MUN|3.7,2.6,3.2,2.8,2.7,2.6|91|4.6|DEF||81|0.05|0.1|
+Darlow|MUN|4,3.1,3.6,3.3,3,2.9|6|4.4|GK||0|0|0|
+De Ligt|MUN|2.7,2.1,2.7,2.5,2.7,2.7|4|4.9|DEF|Unspecified injury - 25% chance of playing|13|0.06|0.04|2026-12-13T19:00Z
+Dorgu|MUN|3.2,2.6,2.9,2.6,2.7,2.7|57|5.7|MID|Knock - 75% chance of playing|38|0.32|0.1|2026-12-27T20:30Z
+Fletcher|MUN|1.2,1.1,1.1,1.1,1.1,1.2|7|4.3|MID||0|0|0|
 Fredricson|MUN|0,0,0,0,0,0|0|4.0|DEF|Has joined Lausanne-Sport permanently|0|0|0|2026-08-18T14:12Z
 Heaton|MUN|3.4,2.6,3,2.8,2.5,2.5|1|4.0|GK||0|0|0|
-Heaven|MUN|2.3,1.8,2.1,2,1.9,1.8|56|4.2|DEF||19|0.03|0.01|
+Heaven|MUN|2.1,1.7,2,1.9,1.7,1.7|64|4.2|DEF||19|0.03|0.01|
 J.Fletcher|MUN|1.2,1.1,1.2,1.2,1.2,1.2|0|4.8|MID||0|0|0|
-Lacey|MUN|1.5,1.3,1.4,1.4,1.4,1.4|51|4.9|MID||0|0.4|0.15|
-Lammens|MUN|3.7,3.1,3.3,3.3,2.8,2.9|94|4.7|GK||100|0|0|
-Maguire|MUN|4.3,3.1,3.7,3.3,3.1,3|95|4.5|DEF||88|0.1|0.05|
-Mainoo|MUN|3.5,3.1,3.3,3.2,3.2,3.2|90|5.5|MID||63|0.07|0.1|
-Martinez|MUN|2.4,1.9,2.5,2.3,2.3,2.3|20|4.8|DEF|Unspecified injury - 50% chance of playing|63|0.03|0.1|2026-12-07T15:00Z
-Mazraoui|MUN|2.9,2.2,2.6,2.3,2.2,2.1|78|4.3|DEF||19|0.06|0.04|
-Mbeumo|MUN|5.6,4.4,5,4.6,4.8,4.8|95|7.5|MID||88|0.49|0.18|
-Mount|MUN|3.1,2.6,2.9,2.7,2.8,2.8|80|5.4|MID||25|0.37|0.1|
-Munro|MUN|1.7,1.5,1.9,1.7,1.8,1.7|17|4.0|DEF||0|0|0|
+Lacey|MUN|1.4,1.2,1.3,1.3,1.3,1.3|58|4.9|MID||0|0.39|0.17|
+Lammens|MUN|3.8,3.1,3.4,3.3,2.8,2.9|94|4.7|GK||100|0|0|
+Maguire|MUN|4.2,3,3.7,3.2,3.1,2.9|96|4.5|DEF||94|0.1|0.04|
+Mainoo|MUN|3.6,3.1,3.4,3.2,3.3,3.2|92|5.5|MID||69|0.06|0.09|
+Martinez|MUN|2.2,1.8,2.4,2.3,2.3,2.3|20|4.8|DEF|Unspecified injury - 50% chance of playing|63|0.03|0.1|2026-12-07T15:00Z
+Mazraoui|MUN|3.1,2.3,2.8,2.4,2.4,2.2|83|4.3|DEF||25|0.06|0.04|
+Mbeumo|MUN|5.1,4,4.6,4.1,4.3,4.3|96|7.5|MID||94|0.46|0.18|
+Mount|MUN|3.3,2.8,3.1,2.9,2.9,2.9|90|5.4|MID||31|0.33|0.08|
+Munro|MUN|1.5,1.3,1.7,1.6,1.7,1.7|16|4.0|DEF||0|0|0|
 Obi|MUN|0,0,0,0,0,0|0|4.5|FWD|Has joined Willem II on loan for the rest of the season|0|0|0|2026-09-14T16:12Z
-Rashford|MUN|4.2,3.5,3.8,3.6,3.7,3.7|90|6.8|MID||31|0.27|0.25|
+Rashford|MUN|4.1,3.3,3.7,3.4,3.5,3.5|92|6.8|MID||38|0.24|0.22|
 Šeško|MUN|0,1.8,1.9,1.8,1.9,2.1|0|6.8|FWD|Shin injury - Unknown return date|0|0.46|0.01|2026-09-20T19:30Z
-Shaw|MUN|3.9,2.7,3.4,2.9,2.8,2.6|92|4.2|DEF||56|0.07|0.09|
-Tielemans|MUN|3.3,2.9,3.1,2.9,3,3|92|5.5|MID||88|0.1|0.11|
+Shaw|MUN|3.9,2.6,3.3,2.9,2.8,2.6|94|4.2|DEF||63|0.06|0.08|
+Tielemans|MUN|3.4,2.9,3.2,3,3.1,3.1|95|5.5|MID||94|0.1|0.11|
 Ugarte|MUN|0,1.2,1.3,1.2,1.3,1.4|0|5.0|MID|Knee injury - Unknown return date|0|0|0|2026-07-23T12:01Z
-Yoro|MUN|0,1.6,1.9,1.8,1.9,1.9|0|4.8|DEF|Hamstring injury - Unknown return date|56|0.03|0.06|2026-12-05T17:00Z
-Zirkzee|MUN|2.2,1.9,2,1.9,2,2|84|5.3|FWD||19|0.36|0.17|
+Yoro|MUN|0,1.6,1.9,1.7,1.8,1.8|0|4.8|DEF|Hamstring injury - Unknown return date|56|0.03|0.06|2026-12-05T17:00Z
+Zirkzee|MUN|2,1.7,1.8,1.8,1.8,1.8|84|5.3|FWD||19|0.35|0.17|
 A.Murphy|NEW|0,0,0,0,0,0|0|4.0|DEF|Has joined FC Kaiserslautern on loan for the rest of the season|0|0|0|2026-08-12T14:05Z
 Bamba|NEW|1.4,1.3,1.3,1.4,1.2,1.4|44|4.7|MID||0|0.06|0.06|
-Barnes|NEW|5.1,4.5,4.7,5,4,4.9|98|6.6|MID||100|0.32|0.16|
+Barnes|NEW|5.1,4.5,4.7,5,3.9,4.8|98|6.6|MID||100|0.32|0.16|
 Bernardinho Cá|NEW|1.2,1.1,1.1,1.2,1,1.2|3|4.5|FWD||0|0|0|
 Botman|NEW|2.6,2.7,2.9,3.1,2.8,2.9|46|5.0|DEF||44|0.03|0.03|
 Burn|NEW|3.3,3.2,3.2,3.5,3,3|94|4.8|DEF||63|0.05|0.02|
 Dedić|NEW|2,2,2,2.1,1.8,1.9|70|4.3|DEF||56|0.02|0.05|
 Elanga|NEW|2.5,2.3,2.3,2.5,2,2.4|77|5.9|MID||44|0.17|0.12|
-Fernandez-Pardo|NEW|3.4,3,3.2,3.3,2.7,3.2|90|5.8|FWD||44|0.33|0.07|
+Fernandez-Pardo|NEW|3.3,3,3.2,3.3,2.7,3.2|90|5.8|FWD||44|0.33|0.07|
 Gillespie|NEW|3,2.8,2.8,3.2,2.6,2.8|0|4.4|GK||0|0|0|
 Hall|NEW|3.6,3.4,3.5,3.8,3.2,3.3|97|5.2|DEF||100|0.05|0.09|
 Horníček|NEW|3,3.1,3.1,3.2,2.9,2.8|94|5.0|GK||100|0|0|
-J.Murphy|NEW|3.3,3,3.1,3.2,2.6,3.1|94|5.9|MID||56|0.08|0.24|
+J.Murphy|NEW|3.2,3,3.1,3.2,2.6,3.1|94|5.9|MID||56|0.08|0.24|
 J.Ramsey|NEW|2.9,2.8,2.8,2.9,2.5,2.8|96|4.8|MID||38|0.07|0.06|
 Jaouen|NEW|0,0,0,0,0,0|0|4.4|GK|Hamstring injury - Unknown return date|0|0|0|2026-09-10T16:00Z
 Joelinton|NEW|3.1,2.8,2.9,3.1,2.6,3|93|5.4|MID||38|0.12|0.04|
@@ -574,7 +576,7 @@ Osula|NEW|2.4,2.3,2.4,2.5,2,2.4|80|5.8|FWD||50|0.12|0.05|
 Pivas|NEW|1.4,1.3,1.3,1.4,1.3,1.4|0|4.0|DEF||0|0|0|
 Pope|NEW|3.5,3.5,3.5,3.7,3.2,3.3|7|4.8|GK||0|0|0|
 Salia|NEW|1.2,1.1,1.1,1.2,1,1.2|0|4.5|FWD||0|0|0|
-Schär|NEW|2.6,2.5,2.5,2.8,2.4,2.5|39|4.8|DEF||13|0.05|0.02|
+Schär|NEW|2.6,2.5,2.6,2.8,2.4,2.6|39|4.8|DEF||13|0.05|0.02|
 Shahar|NEW|0,0,0,0,0,0|0|4.0|DEF|has joined Arouca on loan for the rest of the seaon.|0|0|0|2026-09-11T14:41Z
 Steur|NEW|1.6,1.6,1.6,1.7,1.6,1.8|13|4.6|MID||25|0.01|0.03|
 Thiaw|NEW|3.6,3.3,3.4,3.7,3.1,3.2|60|4.9|DEF|Head injury - 75% chance of playing|94|0.04|0.08|2026-12-27T08:30Z
@@ -584,43 +586,43 @@ Willock|NEW|2.7,2.4,2.5,2.7,2.1,2.6|80|5.0|MID||69|0.29|0.05|
 Wissa|NEW|2.3,2.1,2.2,2.3,1.7,2.2|78|5.7|FWD||50|0.41|0.02|
 Woltemade|NEW|0,0,0,0,0,0|0|5.9|FWD|Has joined Juventus on loan for the rest of the season|0|0.09|0.05|2026-09-02T16:07Z
 Abbott|NFO|0,0,0,0,0,0|0|4.0|DEF|Has joined Southampton on loan for the rest of the season|0|0|0|2026-09-02T16:19Z
-Aina|NFO|1.9,2.8,3.3,2,2.8,2.3|26|4.0|DEF||38|0.01|0.11|
+Aina|NFO|1.7,2.5,3,1.9,2.7,2.2|23|4.0|DEF||38|0.01|0.11|
 Bakwa|NFO|0,0,0,0,0,0|0|5.5|MID|Has joined Lille on loan for the rest of the season|0|0|0|2026-08-27T14:53Z
-Benda|NFO|2.8,3.2,3.5,2.5,2.8,2.8|2|4.5|GK||0|0|0|
+Benda|NFO|2.8,3.2,3.5,2.5,2.8,2.8|1|4.5|GK||0|0|0|
 Bindon|NFO|0,0,0,0,0,0|0|4.0|DEF|Has joined Charlton Athletic on loan for the rest of the season|0|0|0|2026-09-01T13:16Z
-Delap|NFO|3.9,4.1,4.3,3.5,4.3,3.8|96|5.3|FWD||81|0.41|0.08|
-Diomande|NFO|3.6,4.7,5.1,3.3,4.2,3.5|85|5.3|DEF||50|0.11|0.01|
-Dominguez|NFO|1.6,1.8,2,1.8,2.1,1.9|24|4.7|MID|Muscular injury - 75% chance of playing|6|0|0.01|2026-10-24T13:00Z
-Gibbs-White|NFO|4.8,5.3,5.5,4.2,5.4,4.6|98|8.0|MID||94|0.34|0.24|
-Hudson-Odoi|NFO|1.8,2,2.1,1.6,2,1.7|60|5.7|MID||0|0.21|0.1|
+Delap|NFO|3.6,3.8,3.9,3.2,3.9,3.4|97|5.3|FWD||88|0.4|0.07|
+Diomande|NFO|3.6,4.5,5,3.2,4.1,3.5|88|5.3|DEF||56|0.1|0.01|
+Dominguez|NFO|1.5,1.7,1.9,1.7,2,1.9|24|4.7|MID|Muscular injury - 75% chance of playing|6|0|0.01|2026-10-24T13:00Z
+Gibbs-White|NFO|5,5.5,5.8,4.5,5.7,4.9|98|8.0|MID||100|0.37|0.24|
+Hudson-Odoi|NFO|1.7,1.9,2.1,1.7,2.1,1.8|49|5.7|MID||0|0.21|0.1|
 Hutchinson|NFO|0,0,0,0,0,0|0|5.4|MID|Has joined AC Milan on loan for the rest of the season|0|0|0|2026-09-01T13:23Z
-I.Sangaré|NFO|2.2,2.3,2.4,2,2.3,2.1|86|4.6|MID||13|0.03|0.06|
-Igor Jesus|NFO|2.7,2.8,2.9,2.4,2.9,2.6|92|5.6|FWD||31|0.35|0.02|
-Jair Cunha|NFO|2.8,3.9,4.4,2.5,3.4,2.7|96|4.4|DEF||88|0.05|0.02|
+I.Sangaré|NFO|2.4,2.6,2.7,2.3,2.6,2.4|89|4.6|MID||19|0.03|0.05|
+Igor Jesus|NFO|2.4,2.5,2.6,2.1,2.6,2.3|91|5.6|FWD||31|0.34|0.02|
+Jair Cunha|NFO|2.9,4,4.4,2.6,3.5,2.9|96|4.4|DEF||94|0.05|0.02|
 John|NFO|2.4,3.1,3.5,2.2,2.7,2.4|6|4.4|GK||0|0|0|
-Kalimuendo|NFO|1.4,1.5,1.5,1.3,1.6,1.4|28|5.3|FWD||0|0.04|0|
-McAtee|NFO|2.9,3.3,3.7,3.2,3.7,3.4|45|5.5|MID|Hamstring injury - 75% chance of playing|75|0.13|0.16|2026-12-02T20:00Z
-McDonnell|NFO|1.2,1.2,1.3,1.2,1.3,1.3|14|4.5|MID||0|0|0|
-Milenković|NFO|3.3,4.4,4.8,3,3.9,3.3|78|5.4|DEF||56|0.06|0.03|
+Kalimuendo|NFO|1.3,1.4,1.5,1.3,1.5,1.4|25|5.3|FWD||0|0.04|0|
+McAtee|NFO|3,3.2,3.4,2.8,3.2,3|80|5.5|MID||75|0.13|0.17|
+McDonnell|NFO|1.1,1.2,1.2,1.1,1.2,1.2|5|4.5|MID||0|0|0|
+Milenković|NFO|2.9,3.8,4.3,2.6,3.4,2.8|66|5.4|DEF||56|0.06|0.03|
 Morato|NFO|0,0,0,0,0,0|0|5.0|DEF|Has joined West Ham on loan for the rest of the season|0|0|0|2026-09-02T16:19Z
-Muñoz|NFO|3.3,4.4,4.9,2.9,3.9,3.2|95|5.2|DEF||81|0.08|0.09|
-Murillo|NFO|3.4,4.4,4.9,3,3.9,3.3|96|5.5|DEF||94|0.09|0.05|
-N.Williams|NFO|2.6,3.6,4.1,2.2,3.2,2.5|93|4.7|DEF||94|0.07|0.1|
-Ndoye|NFO|3.9,4.2,4.4,3.5,4.3,3.7|91|5.4|MID||81|0.43|0.15|
-Netz|NFO|1.8,2.4,2.6,1.7,2.2,1.8|74|4.4|DEF||6|0.04|0.06|
+Muñoz|NFO|3,4,4.5,2.6,3.6,2.9|92|5.2|DEF||88|0.08|0.09|
+Murillo|NFO|3.6,4.6,5,3.2,4.1,3.5|97|5.5|DEF||100|0.09|0.05|
+N.Williams|NFO|2.5,3.5,4,2.2,3.1,2.5|91|4.7|DEF||94|0.07|0.1|
+Ndoye|NFO|3.4,3.8,4,3.1,3.8,3.3|93|5.4|MID||88|0.4|0.15|
+Netz|NFO|2.2,2.8,3.1,2,2.5,2.2|79|4.4|DEF||13|0.04|0.05|
 O.Richards|NFO|1.4,1.6,1.7,1.3,1.5,1.4|0|3.9|DEF||0|0|0|
 Savona|NFO|0,1.6,1.8,1.3,1.6,1.5|0|4.5|DEF|Knee injury - Unknown return date|0|0|0|2026-07-23T12:01Z
-Schlager|NFO|3.5,3.7,3.8,3.3,3.7,3.4|94|4.9|MID||88|0.04|0.08|
-Sels|NFO|3.1,3.7,4,2.8,3.2,3.1|94|4.9|GK||100|0|0|
-Wood|NFO|1.8,1.9,2.1,1.7,2.2,1.9|7|5.6|FWD|Hamstring injury - Expected back 5 Jan|0|0.73|0.01|2026-12-18T15:00Z
-Yates|NFO|1.9,2,2.1,1.8,2,1.8|80|4.3|MID||31|0.15|0.01|
+Schlager|NFO|3.4,3.6,3.7,3.2,3.6,3.3|94|4.9|MID||94|0.04|0.1|
+Sels|NFO|3.2,3.8,4.2,3,3.3,3.3|94|4.9|GK||100|0|0|
+Wood|NFO|1.6,1.7,1.9,1.7,2.1,1.9|6|5.6|FWD|Hamstring injury - Expected back 5 Jan|0|0.73|0.01|2026-12-18T15:00Z
+Yates|NFO|1.7,2,2.2,1.8,2.1,1.9|65|4.3|MID||31|0.15|0.01|
 Adingra|SUN|0,0,0,0,0,0|0|4.9|MID|Has joined Ajax on loan for the rest of the season|0|0|0|2026-08-20T14:00Z
 Ahoka|SUN|3.4,3.7,3.5,3.4,3.8,3.5|92|4.4|MID||44|0.07|0.06|
 Alderete|SUN|1.7,2.6,2.3,2.1,3.4,2.6|24|4.8|DEF|Illness - 75% chance of playing|13|0.01|0.01|2026-11-30T18:00Z
-Ballard|SUN|2.3,3.9,3.1,2.6,4.2,3.1|82|4.7|DEF||31|0.06|0.03|
+Ballard|SUN|2.3,3.9,3.1,2.6,4.2,3|82|4.7|DEF||31|0.06|0.03|
 Brobbey|SUN|0,2.6,2.4,2.4,3.1,2.9|0|5.6|FWD|Unspecified injury - Unknown return date|50|0.57|0.02|2026-12-20T13:30Z
 Browne|SUN|0,1.2,1.1,1.1,1.2,1.2|0|4.5|MID|Ankle injury - Unknown return date|0|0|0|2026-12-15T19:00Z
-Danso|SUN|2.8,4.2,3.2,2.8,4.3,3.3|92|5.0|DEF||63|0.06|0.03|
+Danso|SUN|2.9,4.2,3.2,2.8,4.3,3.3|92|5.0|DEF||63|0.06|0.03|
 Diarra|SUN|2.7,3.1,2.6,2.5,3.1,2.6|93|5.3|MID||13|0.09|0.24|
 E.Le Fée|SUN|2.8,3.5,3.6,3.7,4.6,4.1|27|5.6|MID|Knee injury - 50% chance of playing|75|0.35|0.17|2026-11-29T17:00Z
 Ellborg|SUN|2.9,3.5,2.6,2.9,3.6,3.3|7|4.4|GK||0|0|0|
@@ -629,15 +631,15 @@ Hjelde|SUN|0,0,0,0,0,0|0|4.0|DEF|Has joined KV Mechelen on loan for the rest of 
 Hume|SUN|3.2,5,3.7,3.1,5.1,3.6|97|4.2|DEF||88|0.13|0.13|
 Isidor|SUN|2.7,3,2.7,2.6,3.2,2.8|91|5.3|FWD||38|0.52|0.03|
 J.Angulo|SUN|1.2,1.3,1.2,1.2,1.3,1.2|25|4.4|FWD||0|0|0.09|
-Jocelin.T|SUN|1.6,1.7,1.6,1.7,1.9,1.8|29|4.9|MID||0|0|0.07|
+Jocelin.T|SUN|1.6,1.7,1.6,1.6,1.9,1.8|29|4.9|MID||0|0|0.07|
 Jones|SUN|1.3,1.8,1.6,1.5,2.4,1.9|12|4.0|DEF||0|0|0|
 Masuaku|SUN|0,0,0,0,0,0|0|4.0|DEF|Has joined Konyaspor permanently|0|0|0|2026-08-12T14:08Z
 Methalie|SUN|1.3,1.9,1.6,1.4,2.3,1.7|23|4.5|DEF||6|0.02|0.01|
 Meunier|SUN|1.9,3,2.3,2,3.4,2.5|6|4.4|DEF|Muscular injury - 25% chance of playing|63|0.06|0.08|2026-12-26T20:30Z
 Mukiele|SUN|3.4,5,3.8,3.4,5.1,3.9|97|5.3|DEF||94|0.1|0.07|
-Mundle|SUN|1.4,1.5,1.5,1.5,1.8,1.6|4|4.8|MID|Knee injury - Expected back 2 Jan|0|15.3|0|2026-09-09T14:00Z
+Mundle|SUN|1.4,1.5,1.5,1.5,1.8,1.6|3|4.8|MID|Knee injury - Expected back 2 Jan|0|15.3|0|2026-09-09T14:00Z
 N.Angulo|SUN|0,2.9,2.6,2.5,3,2.6|0|4.9|MID|Suspended until 2 Jan|69|0.11|0.04|2026-12-26T16:00Z
-O'Nien|SUN|2.9,4.6,3.4,2.9,4.7,3.5|95|3.9|DEF||69|0.12|0.03|
+O'Nien|SUN|3,4.6,3.4,2.9,4.7,3.5|95|3.9|DEF||69|0.12|0.03|
 Patterson|SUN|0,0,0,0,0,0|0|4.0|GK|Has joined Wrexham permanently|0|0|0|2026-08-12T14:08Z
 Proctor|SUN|1.1,1.2,1.2,1.2,1.4,1.3|15|4.5|MID||0|0|0|
 Reinildo|SUN|2.4,4,2.8,2.4,4.1,2.9|97|4.4|DEF||100|0.01|0.05|
@@ -658,9 +660,9 @@ Dubravka|TOT|2.6,2.5,3,3,2.9,3.1|2|3.8|GK||0|0|0|
 Fernandes|TOT|3.3,3,3.2,3.4,3.3,3.5|88|5.5|MID||63|0.04|0.12|
 Gallagher|TOT|1.9,1.9,2.1,2.2,2.2,2.4|57|5.2|MID||31|0.27|0.06|
 Gray|TOT|2.2,2.1,2.3,2.5,2.4,2.6|79|4.8|MID||69|0.06|0.07|
-Gunter|TOT|2.5,2.5,3.1,2.9,2.9,3.1|4|4.0|GK||0|0|0|
-Kinsky|TOT|3.8,3.1,3.9,4.3,3.6,4.5|94|4.5|GK||100|0|0|
-Knightbridge|TOT|2.5,2.5,3.1,2.9,2.9,3.1|1|4.0|GK||0|0|0|
+Gunter|TOT|2.6,2.5,3.1,2.9,2.9,3.1|4|4.0|GK||0|0|0|
+Kinsky|TOT|3.8,3.1,3.9,4.3,3.7,4.5|94|4.5|GK||100|0|0|
+Knightbridge|TOT|2.6,2.5,3.1,2.9,2.9,3.1|1|4.0|GK||0|0|0|
 Kudus|TOT|3.7,3.2,3.6,3.9,3.6,4|97|6.4|MID||69|0.15|0.13|
 Kulusevski|TOT|1.8,1.6,1.7,1.9,1.8,2|81|6.5|MID||0|0.05|0.1|
 Maddison|TOT|4,3.5,3.8,4.2,3.9,4.4|91|6.3|MID||50|0.37|0.16|
@@ -684,9 +686,9 @@ Souza|TOT|0,0,0,0,0,0|0|4.0|DEF|Has joined FC Porto on loan for the rest of the 
 Spence|TOT|0,0,0,0,0,0|0|4.5|DEF|Has joined Internazionale permanently|0|0|0|2026-08-18T14:13Z
 Tel|TOT|2.4,2.1,2.4,2.6,2.4,2.7|86|5.6|MID||44|0.13|0.09|
 Tonali|TOT|3.7,3.3,3.6,3.9,3.6,4|90|5.1|MID||94|0.11|0.13|
-Tosin|TOT|1.6,1.4,1.7,2,1.8,2.4|4|4.3|DEF|Calf injury - Expected back 6 Jan|13|0.07|0.03|2026-12-14T21:30Z
+Tosin|TOT|1.6,1.4,1.7,2,1.8,2.4|3|4.3|DEF|Calf injury - Expected back 6 Jan|13|0.07|0.03|2026-12-14T21:30Z
 Udogie|TOT|2.5,2.1,2.5,3,2.4,3.2|85|4.4|DEF||31|0|0.17|
-Van de Ven|TOT|3.1,2.6,3.3,3.8,3.1,4|96|5.0|DEF||88|0.05|0.02|
+Van de Ven|TOT|3.1,2.6,3.3,3.8,3.2,4.1|96|5.0|DEF||88|0.05|0.02|
 Van Hecke|TOT|4,3.4,4.2,4.6,4,4.9|91|5.1|DEF||100|0.13|0.06|
 Vicario|TOT|0,0,0,0,0,0|0|4.5|GK|Has joined Juventus on loan for the rest of the season|0|0|0|2026-08-19T13:55Z
 Williams-Barnett|TOT|2.7,2.4,2.6,2.8,2.6,2.9|90|4.4|MID||31|0.27|0.15|
